@@ -9,7 +9,7 @@ tags: ["客戶管理", "中小企業營運"]
 heroImage: "/blog/how-to-fire-a-customer.jpg"
 heroAlt: "兩個人隔著桌子握手，把一段對話收尾"
 heroCredit: "Rock Staar"
-draft: false
+draft: true
 locale: zh-hant
 translationKey: fire-a-customer
 slug: ruhe-jieshu-yiwei-kehu-de-hezuo

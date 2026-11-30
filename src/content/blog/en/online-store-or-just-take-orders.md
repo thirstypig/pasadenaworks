@@ -11,7 +11,7 @@ tags:
 heroImage: '/blog/online-store-or-just-take-orders.jpg'
 heroAlt: A person taping shut a cardboard shipping box on a table
 heroCredit: Bench Accounting
-draft: false
+draft: true
 locale: en
 translationKey: online-store-vs-orders
 slug: online-store-or-just-take-orders

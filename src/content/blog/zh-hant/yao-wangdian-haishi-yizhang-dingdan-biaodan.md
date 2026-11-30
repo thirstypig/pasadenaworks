@@ -9,7 +9,7 @@ tags: ["電商", "網站規劃"]
 heroImage: "/blog/online-store-or-just-take-orders.jpg"
 heroAlt: "一個人在桌上用膠帶封住一個紙箱"
 heroCredit: "Bench Accounting"
-draft: false
+draft: true
 locale: zh-hant
 translationKey: online-store-vs-orders
 slug: yao-wangdian-haishi-yizhang-dingdan-biaodan

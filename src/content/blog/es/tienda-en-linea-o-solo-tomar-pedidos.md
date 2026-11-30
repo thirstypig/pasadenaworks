@@ -9,7 +9,7 @@ tags: ["comercio electrónico", "planeación web"]
 heroImage: "/blog/online-store-or-just-take-orders.jpg"
 heroAlt: "Una persona sellando con cinta una caja de cartón sobre una mesa"
 heroCredit: "Bench Accounting"
-draft: false
+draft: true
 locale: es
 translationKey: online-store-vs-orders
 slug: tienda-en-linea-o-solo-tomar-pedidos
