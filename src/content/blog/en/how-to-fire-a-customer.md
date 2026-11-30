@@ -11,7 +11,7 @@ tags:
 heroImage: '/blog/how-to-fire-a-customer.jpg'
 heroAlt: 'Two people shaking hands over a table, closing out a conversation'
 heroCredit: Rock Staar
-draft: false
+draft: true
 locale: en
 translationKey: fire-a-customer
 slug: how-to-fire-a-customer

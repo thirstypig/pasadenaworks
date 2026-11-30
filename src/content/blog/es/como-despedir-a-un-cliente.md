@@ -9,7 +9,7 @@ tags: ["manejo de clientes", "operación del negocio"]
 heroImage: "/blog/how-to-fire-a-customer.jpg"
 heroAlt: "Dos personas dándose la mano sobre una mesa, cerrando una conversación"
 heroCredit: "Rock Staar"
-draft: false
+draft: true
 locale: es
 translationKey: fire-a-customer
 slug: como-despedir-a-un-cliente
