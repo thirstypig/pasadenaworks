@@ -1252,3 +1252,58 @@ Read that file before re-investigating any of these.
 ## Status file
 
 STATUS.md is read by Jimmy's claude.ai assistant as the source of truth. Whenever a change affects scope, stack, hosting, URLs, shipped features, open bugs, or next phases, update STATUS.md and its Last updated date in the SAME commit.
+
+## Status handoff
+
+At the end of every session where anything changed (code, decisions, or plans), update STATUS.md: bump Last updated, rewrite the TL;DR, move finished items to Shipped recently, and refresh In progress / Next up / Needs Jimmy. Commit it with the session's other changes and push. Never put secrets, API keys, env values, passwords, or client/patient personal details in STATUS.md. Assume this file is public.
+
+## Vibe Coding Playbook (added 2026-11-30)
+
+The sections below were added from the owner's Vibe Coding Playbook. Everything
+above this heading predates it and still applies. Where the two disagree, the
+note under the playbook rule says which wins. "Who you're working with" applies
+to these sections too: plain language, and run `npm run build` before saying
+you're done.
+
+### Project
+- Stack: Astro 7 static site (TypeScript), four locales, deployed to GitHub Pages by `.github/workflows/deploy.yml` on push to `main` and on a daily schedule. Tina CMS is a local-only editor (devDependency). Details: "What this is", "Commands" and "Where things live" above.
+- Run locally: `npm install`, then `npm run dev` (http://localhost:3180) or `npm run build` + `npm run preview`.
+- Tests: `npm run test` (Vitest, 36 test files next to the code they test; some need `dist/` and skip without it, so run after `npm run build`), plus `npm run typecheck`. `ci.yml` runs both on every pull request and branch push.
+- Playwright is not installed; see `docs/setup-plan.md`.
+
+### Communication rules
+- End every task with a summary of 5 lines or fewer: what changed, what was tested and how, what is NOT tested, risks, and decisions needed from me.
+- Don't dump long logs or full files unless I ask.
+- When you need my input, ALWAYS use the AskUserQuestion tool. Never ask open-ended questions in chat.
+- Before any non-trivial change, state your assumptions in one line. Ask first if a wrong guess would waste real time.
+- Start bigger tasks in plan mode.
+
+### Testing rules
+- Before building a feature, turn each acceptance criterion in the spec into a test, and show me the test list first.
+- Tests must fail before the feature exists and pass after it's built.
+- Never edit a test just to make it pass without telling me why.
+- Every user-facing feature or page change needs a Playwright check of its main flow. (Playwright is not installed yet. Adding it is a new devDependency, so say why first, per "Who you're working with". See `docs/setup-plan.md`.)
+- Run the full test suite and show me the results before saying a task is done.
+
+### Architecture rules
+Adapted for Astro, which decides a page's URL from where its file sits in `src/pages/` (see `docs/decisions.md`):
+- Route files stay where the router needs them (`src/pages/**`). Never move a route file to restructure code; that changes URLs and breaks Hard rule 3. Keep route files thin.
+- Feature logic lives in data and utility modules: copy in `src/data/<name>.ts` (one module per feature, as "Copy changes go in `src/data/`" above already requires), presentation in `src/components/`, helpers in `src/utils/`, with each module's test beside it.
+- Don't import another feature's internals; use what its module exports.
+- Code shared across features goes in one place: `src/i18n/` for locales, routes and UI strings, `src/layouts/Base.astro` for SEO tags, `src/utils/` for helpers, `src/styles/global.css` for tokens.
+- Ask me before changing anything outside the current feature, especially `src/i18n/`, `Base.astro`, `astro.config.mjs`, `tina/` and the workflows, which affect every page or every deploy.
+- New features get a new module, not more code added to an existing one.
+
+### Workflow rules
+- Commit after every working step with a clear message.
+- Before finishing, list the files you touched and what else could be affected.
+- Never put secrets in code. Use .env, and make sure it's in .gitignore. (It is. The Formspree form ID in `src/data/site.ts` is public by design.)
+- Add logging to new features. (No server here, per Hard rule 4: for scripts, print to the console as `scripts/` already does; for pages, build-time checks and tests. See `docs/setup-plan.md`.)
+- Read /docs/decisions.md before changing architecture, and add a line for each new decision.
+
+### Second-opinion review
+- When I ask for a review, review as if you didn't write the code. Report only bugs, security holes, or data-loss risks, each tied to a spec requirement or a failing test. No style nitpicks.
+- External reviewers (like Codex) are read-only. Only Claude Code edits code.
+
+### Lessons learned
+- 2026-11-30: Asked an open-ended question in chat instead of using AskUserQuestion. Every question goes through the tool.
