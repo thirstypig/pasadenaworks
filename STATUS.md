@@ -26,20 +26,19 @@ Four-language marketing site for Pasadena Works, a consultancy for independent h
 - About page and Transition Planning service in four languages.
 - Blog posts end with a "who we are + free call" box.
 - One blog pillar per service; 61 unpublished posts triaged (keep / adapt / replace).
-- Re-aimed at practices, all four languages (#97–#106): every ADAPT post through 05-24. All three REPLACE posts written: 12-21 online booking vs intake, 12-28 front-desk procedures, and a fax post replacing Small Business Saturday (2027-11-08). Replaced drafts were never live.
+- Re-aimed at practices, all four languages (#97–#106): every ADAPT post through 05-24. Six posts corrected for Google's rewritten AI-features page (now quoted verbatim, all links on its new URL); a dead HHS link replaced with 45 CFR 164.524. All three REPLACE posts written: 12-21 online booking vs intake, 12-28 front-desk procedures, and a fax post replacing Small Business Saturday (2027-11-08). Replaced drafts were never live.
 
 ## In progress
 - Re-aim queue, meant to stay ~8 weeks ahead; now well past that. Next adapt: 05-31.
 
 ## Open bugs / known issues
-- Google rewrote its AI-features page and its generative-AI Search Console report now shows clicks (verified 2026-12-07). 01-18, 02-01, 02-08, 05-31, 07-12 and 07-26 quote the old wording; fix before 01-18.
+- 06-21 (un-adapted) argues Search Console has no AI line to read; the generative AI report now shows clicks, so its premise must be rebuilt when it is adapted. zh-tw Google pages now say AI 摘要, not AI 總覽.
 - 10-26, 11-02, 11-09 and 11-23 went live un-adapted; reword in place only, URLs must not change.
-- hhs.gov and leginfo block scripts: check the HHS links and the fax post's e-prescribing date by hand.
 - todos/046 pending: attorney questions on TCPA, CMIA, BAA wording and broker licensing. The Transition pillar has 0 posts until 046 (e).
 - `npm audit`: 2 moderate (express/qs via Tina dev tooling), blocked upstream.
 
 ## Next phases (in order)
-1. Correct the stale Google AI-features quotes and the "impressions only" claim in 01-18, 02-01, 02-08, 05-31, 07-12 and 07-26 (all four languages) before 01-18; then continue the adapt queue from 05-31.
+1. Continue the adapt queue from 05-31 (06-21 next after it).
 2. Attorney hour (todos/046), then Transition posts.
 3. Success stories, once real figures and consent exist (spec §9).
 4. Per-specialty pages, if one practice type becomes a steady client source (spec §9).
