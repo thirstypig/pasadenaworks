@@ -1,6 +1,6 @@
 # STATUS — pasadenaworks
 
-**Last updated:** 2026-11-11
+**Last updated:** 2026-12-07
 
 ## One-line description
 Four-language marketing site for Pasadena Works, a consultancy for independent health practices in Southern California.
@@ -30,18 +30,17 @@ Four-language marketing site for Pasadena Works, a consultancy for independent h
 - Readability scorer fixes; MASTER-PORTS.md no longer published.
 
 ## In progress
-- Re-aiming scheduled posts in date order, meant to stay ~8 weeks ahead. Stalled: the 10-26, 11-02 and 11-09 posts went live un-adapted.
+- Re-aiming scheduled posts in date order, meant to stay ~8 weeks ahead. Behind: 10-26, 11-02, 11-09 and 11-23 went live un-adapted. Rose Parade (moved 12-07 → 12-14 to fill the held online-store slot), Lunar New Year (01-04) and the 01-11 post (now "when to drop an insurance plan" — commercial plans only, never declining patients) are re-aimed at practices in all four languages as of 2026-12-07. Next: 01-18 and 01-25 ChatGPT, 02-01 AI Overviews.
 
 ## Open bugs / known issues
-- **2026-11-16 "How to fire a customer" is still scheduled in all four languages.** The triage marked it REPLACE as a legal hazard (dismissing a patient is regulated). It auto-publishes in 5 days.
-- The 2026-12-14 "online store" post is marked REPLACE and has not been replaced.
+- "How to fire a customer" (11-16) and "online store" (12-14) are held as drafts (PR #101); neither REPLACE post has been written. The 11-16 slot passed empty.
+- The four live un-adapted posts can only be reworded in place; their URLs must not change.
 - todos/046 pending: attorney questions on TCPA, CMIA, BAA wording and broker licensing.
 - The Transition pillar has 0 posts, blocked on 046 (e).
 - `npm audit`: 2 moderate (express/qs via Tina dev tooling), blocked upstream.
-- CONTENT-STATUS.md was last regenerated 2026-10-12.
 
 ## Next phases (in order)
-1. Replace or reschedule the 11-16 post; catch up the adapt/replace queue.
+1. Catch up the adapt queue to eight weeks ahead (through 02-01), then write the two REPLACE posts.
 2. Attorney hour (todos/046), then Transition posts.
 3. Success stories, once real figures and consent exist (spec §9).
 4. Per-specialty pages, if one practice type becomes a steady source of clients (spec §9).

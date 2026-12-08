@@ -1,6 +1,6 @@
 # Content status
 
-> **Generated 2026-11-30 by `npm run content:status` — do not edit by hand.**
+> **Generated 2026-12-07 by `npm run content:status` — do not edit by hand.**
 > Editing this file (here or in Tina) will be overwritten the next time it
 > runs. Change the posts themselves; then regenerate.
 
@@ -29,58 +29,58 @@ English-only (its translations missed the date) · ✏️ draft, will not publis
 | 2026-11-09 | Which service should you stop offering? | consulting | ✅ | ✅ | ✅ | ✅ live |
 | 2026-11-16 | How to fire a customer without burning the relationship | consulting | ✅ | ✅ | ✅ | ✏️ draft |
 | 2026-11-23 | Should you redesign your website, or just fix what's broken? | websites | ✅ | ✅ | ✅ | ✅ live |
-| 2026-12-07 | Getting ready for Rose Parade season: what Pasadena businesses should check every December | websites | ✅ | ✅ | ✅ | ⏳ 7 days |
 | 2026-12-14 | Do you need an online store, or just a way to take orders? | websites | ✅ | ✅ | ✅ | ✏️ draft |
-| 2027-01-04 | Marketing to the San Gabriel Valley's Lunar New Year crowd | websites | ✅ | ✅ | ✅ | ⏳ 35 days |
-| 2027-01-11 | How to know when to walk away from a bad-fit client | consulting | ✅ | ✅ | ✅ | ⏳ 42 days |
-| 2027-01-18 | Why doesn't my business come up when someone asks ChatGPT? | websites | ✅ | ✅ | ✅ | ⏳ 49 days |
-| 2027-01-25 | Should you let ChatGPT write your website copy? | websites | ✅ | ✅ | ✅ | ⏳ 56 days |
-| 2027-02-01 | What Google's AI Overviews changed for a local business | websites | ✅ | ✅ | ✅ | ⏳ 63 days |
-| 2027-02-08 | People are getting answers without clicking. What that means for you. | websites | ✅ | ✅ | ✅ | ⏳ 70 days |
-| 2027-02-15 | What a physician's website actually needs | websites | ✅ | ✅ | ✅ | ⏳ 77 days |
-| 2027-02-22 | Local SEO for medical practices | websites | ✅ | ✅ | ✅ | ⏳ 84 days |
-| 2027-03-01 | What AI is genuinely good at for a small business, and what it isn't | consulting | ✅ | ✅ | ✅ | ⏳ 91 days |
-| 2027-03-08 | Who actually owns your website? | consulting | ✅ | ✅ | ✅ | ⏳ 98 days |
-| 2027-03-15 | What to do when your web developer stops answering | consulting | ✅ | ✅ | ✅ | ⏳ 105 days |
-| 2027-03-22 | How to show up in ChatGPT, Claude, Gemini and Perplexity answers | websites | ✅ | ✅ | ✅ | ⏳ 112 days |
-| 2027-03-29 | HIPAA and your website: the parts that trip people up | digitize | ✅ | ✅ | ✅ | ⏳ 119 days |
-| 2027-04-05 | Choosing an EHR: what actually matters for a small practice | digitize | ✅ | ✅ | ✅ | ⏳ 126 days |
-| 2027-04-12 | Using AI to answer customer enquiries without sounding like a robot | consulting | ✅ | ✅ | ✅ | ⏳ 133 days |
-| 2027-04-19 | How to get your domain name back | websites | ✅ | ✅ | ✅ | ⏳ 140 days |
-| 2027-04-26 | What should SEO actually cost? | consulting | ✅ | ✅ | ✅ | ⏳ 147 days |
-| 2027-05-03 | Is "GEO" real, or SEO with a new name? | websites | ✅ | ✅ | ✅ | ⏳ 154 days |
-| 2027-05-10 | Switching EHR without losing your schedule | digitize | ✅ | ✅ | ✅ | ⏳ 161 days |
-| 2027-05-17 | Are Google Ads worth it for an optometrist? | websites | ✅ | ✅ | ✅ | ⏳ 168 days |
-| 2027-05-24 | Can AI write your Google Business Profile posts? | websites | ✅ | ✅ | ✅ | ⏳ 175 days |
-| 2027-05-31 | How to tell whether you're being overcharged for a website | consulting | ✅ | ✅ | ✅ | ⏳ 182 days |
-| 2027-06-07 | Website accessibility lawsuits in California: what's actually real | websites | ✅ | ✅ | ✅ | ⏳ 189 days |
-| 2027-06-14 | Making your site accessible without rebuilding it | websites | ✅ | ✅ | ✅ | ⏳ 196 days |
-| 2027-06-21 | How to tell whether AI search is sending you customers | websites | ✅ | ✅ | ✅ | ⏳ 203 days |
-| 2027-06-28 | How an independent outranks a chain in local search | websites | ✅ | ✅ | ✅ | ⏳ 210 days |
-| 2027-07-05 | AI-generated photos on your website: when it backfires | websites | ✅ | ✅ | ✅ | ⏳ 217 days |
-| 2027-07-12 | What does a marketing consultant charge, and for what? | consulting | ✅ | ✅ | ✅ | ⏳ 224 days |
-| 2027-07-19 | Websites that barely change: what restraint is actually worth | websites | ✅ | ✅ | ✅ | ⏳ 231 days |
-| 2027-07-26 | Does your website need an llms.txt file? | websites | ✅ | ✅ | ✅ | ⏳ 238 days |
-| 2027-08-02 | Own your name online: what the Sriracha fight teaches small businesses | websites | ✅ | ✅ | ✅ | ⏳ 245 days |
-| 2027-08-09 | What to tell an employee who wants to "use AI" for marketing | consulting | ✅ | ✅ | ✅ | ⏳ 252 days |
-| 2027-08-16 | Trader Joe's doesn't buy ads. Why that's a bad model to copy. | websites | ✅ | ✅ | ✅ | ⏳ 259 days |
-| 2027-08-23 | What an ADA website lawsuit actually looks like, read from the filing | websites | ✅ | ✅ | ✅ | ⏳ 266 days |
-| 2027-08-30 | The California businesses sued over their websites, and what they had in common | websites | ✅ | ✅ | ✅ | ⏳ 273 days |
-| 2027-09-06 | Accessibility overlay widgets did not stop the lawsuits | websites | ✅ | ✅ | ✅ | ⏳ 280 days |
-| 2027-09-13 | What "ADA compliant" vendors promise, against what the record says | consulting | ✅ | ✅ | ✅ | ⏳ 287 days |
-| 2027-09-20 | Google Business Profile suspensions: what gets a real business shut out | websites | ✅ | ✅ | ✅ | ⏳ 294 days |
-| 2027-09-27 | Q4 checklist: what to fix before the holiday rush | consulting | ✅ | ✅ | ✅ | ⏳ 301 days |
-| 2027-10-04 | Fake reviews and review extortion: what the rule actually bans | websites | ✅ | ✅ | ✅ | ⏳ 308 days |
-| 2027-10-11 | When a competitor reports your listing, or quietly edits it | websites | ✅ | ✅ | ✅ | ⏳ 315 days |
-| 2027-10-18 | Businesses that lost their own domain name, and how | websites | ✅ | ✅ | ✅ | ⏳ 322 days |
-| 2027-10-25 | What happens to your site when your developer's company dissolves | consulting | ✅ | ✅ | ✅ | ⏳ 329 days |
-| 2027-11-01 | Disputed handovers: who owned the website, according to the record | consulting | ✅ | ✅ | ✅ | ⏳ 336 days |
-| 2027-11-08 | Small Business Saturday: worth the effort? | websites | ✅ | ✅ | ✅ | ⏳ 343 days |
-| 2027-11-15 | Holiday hours on your Google Business Profile | websites | ✅ | ✅ | ✅ | ⏳ 350 days |
-| 2027-11-22 | What published research says about how people actually use AI search | websites | ✅ | ✅ | ✅ | ⏳ 357 days |
-| 2027-11-29 | When an assistant gets your business details wrong | websites | ✅ | ✅ | ✅ | ⏳ 364 days |
-| 2027-12-06 | What agencies actually charge, and why the \"rate surveys\" don't answer it | consulting | ✅ | ✅ | ✅ | ⏳ 371 days |
-| 2027-12-13 | What owners report about their websites: the survey data | consulting | ✅ | ✅ | ✅ | ⏳ 378 days |
+| 2026-12-14 | Rose Parade week: what a Pasadena practice should check before New Year's | websites | ✅ | ✅ | ✅ | ⏳ 7 days |
+| 2027-01-04 | Lunar New Year at a San Gabriel Valley practice: hours, schedules and patients | websites | ✅ | ✅ | ✅ | ⏳ 28 days |
+| 2027-01-11 | How to know when your practice should drop an insurance plan | consulting | ✅ | ✅ | ✅ | ⏳ 35 days |
+| 2027-01-18 | Why doesn't my business come up when someone asks ChatGPT? | websites | ✅ | ✅ | ✅ | ⏳ 42 days |
+| 2027-01-25 | Should you let ChatGPT write your website copy? | websites | ✅ | ✅ | ✅ | ⏳ 49 days |
+| 2027-02-01 | What Google's AI Overviews changed for a local business | websites | ✅ | ✅ | ✅ | ⏳ 56 days |
+| 2027-02-08 | People are getting answers without clicking. What that means for you. | websites | ✅ | ✅ | ✅ | ⏳ 63 days |
+| 2027-02-15 | What a physician's website actually needs | websites | ✅ | ✅ | ✅ | ⏳ 70 days |
+| 2027-02-22 | Local SEO for medical practices | websites | ✅ | ✅ | ✅ | ⏳ 77 days |
+| 2027-03-01 | What AI is genuinely good at for a small business, and what it isn't | consulting | ✅ | ✅ | ✅ | ⏳ 84 days |
+| 2027-03-08 | Who actually owns your website? | consulting | ✅ | ✅ | ✅ | ⏳ 91 days |
+| 2027-03-15 | What to do when your web developer stops answering | consulting | ✅ | ✅ | ✅ | ⏳ 98 days |
+| 2027-03-22 | How to show up in ChatGPT, Claude, Gemini and Perplexity answers | websites | ✅ | ✅ | ✅ | ⏳ 105 days |
+| 2027-03-29 | HIPAA and your website: the parts that trip people up | digitize | ✅ | ✅ | ✅ | ⏳ 112 days |
+| 2027-04-05 | Choosing an EHR: what actually matters for a small practice | digitize | ✅ | ✅ | ✅ | ⏳ 119 days |
+| 2027-04-12 | Using AI to answer customer enquiries without sounding like a robot | consulting | ✅ | ✅ | ✅ | ⏳ 126 days |
+| 2027-04-19 | How to get your domain name back | websites | ✅ | ✅ | ✅ | ⏳ 133 days |
+| 2027-04-26 | What should SEO actually cost? | consulting | ✅ | ✅ | ✅ | ⏳ 140 days |
+| 2027-05-03 | Is "GEO" real, or SEO with a new name? | websites | ✅ | ✅ | ✅ | ⏳ 147 days |
+| 2027-05-10 | Switching EHR without losing your schedule | digitize | ✅ | ✅ | ✅ | ⏳ 154 days |
+| 2027-05-17 | Are Google Ads worth it for an optometrist? | websites | ✅ | ✅ | ✅ | ⏳ 161 days |
+| 2027-05-24 | Can AI write your Google Business Profile posts? | websites | ✅ | ✅ | ✅ | ⏳ 168 days |
+| 2027-05-31 | How to tell whether you're being overcharged for a website | consulting | ✅ | ✅ | ✅ | ⏳ 175 days |
+| 2027-06-07 | Website accessibility lawsuits in California: what's actually real | websites | ✅ | ✅ | ✅ | ⏳ 182 days |
+| 2027-06-14 | Making your site accessible without rebuilding it | websites | ✅ | ✅ | ✅ | ⏳ 189 days |
+| 2027-06-21 | How to tell whether AI search is sending you customers | websites | ✅ | ✅ | ✅ | ⏳ 196 days |
+| 2027-06-28 | How an independent outranks a chain in local search | websites | ✅ | ✅ | ✅ | ⏳ 203 days |
+| 2027-07-05 | AI-generated photos on your website: when it backfires | websites | ✅ | ✅ | ✅ | ⏳ 210 days |
+| 2027-07-12 | What does a marketing consultant charge, and for what? | consulting | ✅ | ✅ | ✅ | ⏳ 217 days |
+| 2027-07-19 | Websites that barely change: what restraint is actually worth | websites | ✅ | ✅ | ✅ | ⏳ 224 days |
+| 2027-07-26 | Does your website need an llms.txt file? | websites | ✅ | ✅ | ✅ | ⏳ 231 days |
+| 2027-08-02 | Own your name online: what the Sriracha fight teaches small businesses | websites | ✅ | ✅ | ✅ | ⏳ 238 days |
+| 2027-08-09 | What to tell an employee who wants to "use AI" for marketing | consulting | ✅ | ✅ | ✅ | ⏳ 245 days |
+| 2027-08-16 | Trader Joe's doesn't buy ads. Why that's a bad model to copy. | websites | ✅ | ✅ | ✅ | ⏳ 252 days |
+| 2027-08-23 | What an ADA website lawsuit actually looks like, read from the filing | websites | ✅ | ✅ | ✅ | ⏳ 259 days |
+| 2027-08-30 | The California businesses sued over their websites, and what they had in common | websites | ✅ | ✅ | ✅ | ⏳ 266 days |
+| 2027-09-06 | Accessibility overlay widgets did not stop the lawsuits | websites | ✅ | ✅ | ✅ | ⏳ 273 days |
+| 2027-09-13 | What "ADA compliant" vendors promise, against what the record says | consulting | ✅ | ✅ | ✅ | ⏳ 280 days |
+| 2027-09-20 | Google Business Profile suspensions: what gets a real business shut out | websites | ✅ | ✅ | ✅ | ⏳ 287 days |
+| 2027-09-27 | Q4 checklist: what to fix before the holiday rush | consulting | ✅ | ✅ | ✅ | ⏳ 294 days |
+| 2027-10-04 | Fake reviews and review extortion: what the rule actually bans | websites | ✅ | ✅ | ✅ | ⏳ 301 days |
+| 2027-10-11 | When a competitor reports your listing, or quietly edits it | websites | ✅ | ✅ | ✅ | ⏳ 308 days |
+| 2027-10-18 | Businesses that lost their own domain name, and how | websites | ✅ | ✅ | ✅ | ⏳ 315 days |
+| 2027-10-25 | What happens to your site when your developer's company dissolves | consulting | ✅ | ✅ | ✅ | ⏳ 322 days |
+| 2027-11-01 | Disputed handovers: who owned the website, according to the record | consulting | ✅ | ✅ | ✅ | ⏳ 329 days |
+| 2027-11-08 | Small Business Saturday: worth the effort? | websites | ✅ | ✅ | ✅ | ⏳ 336 days |
+| 2027-11-15 | Holiday hours on your Google Business Profile | websites | ✅ | ✅ | ✅ | ⏳ 343 days |
+| 2027-11-22 | What published research says about how people actually use AI search | websites | ✅ | ✅ | ✅ | ⏳ 350 days |
+| 2027-11-29 | When an assistant gets your business details wrong | websites | ✅ | ✅ | ✅ | ⏳ 357 days |
+| 2027-12-06 | What agencies actually charge, and why the \"rate surveys\" don't answer it | consulting | ✅ | ✅ | ✅ | ⏳ 364 days |
+| 2027-12-13 | What owners report about their websites: the survey data | consulting | ✅ | ✅ | ✅ | ⏳ 371 days |
 
 ## What needs doing
 
