@@ -30,9 +30,9 @@ English-only (its translations missed the date) · ✏️ draft, will not publis
 | 2026-11-16 | How to fire a customer without burning the relationship | consulting | ✅ | ✅ | ✅ | ✏️ draft |
 | 2026-11-23 | Should you redesign your website, or just fix what's broken? | websites | ✅ | ✅ | ✅ | ✅ live |
 | 2026-12-14 | Do you need an online store, or just a way to take orders? | websites | ✅ | ✅ | ✅ | ✏️ draft |
-| 2026-12-14 | Getting ready for Rose Parade season: what Pasadena businesses should check every December | websites | ✅ | ✅ | ✅ | ⏳ 7 days |
-| 2027-01-04 | Marketing to the San Gabriel Valley's Lunar New Year crowd | websites | ✅ | ✅ | ✅ | ⏳ 28 days |
-| 2027-01-11 | How to know when to walk away from a bad-fit client | consulting | ✅ | ✅ | ✅ | ⏳ 35 days |
+| 2026-12-14 | Rose Parade week: what a Pasadena practice should check before New Year's | websites | ✅ | ✅ | ✅ | ⏳ 7 days |
+| 2027-01-04 | Lunar New Year at a San Gabriel Valley practice: hours, schedules and patients | websites | ✅ | ✅ | ✅ | ⏳ 28 days |
+| 2027-01-11 | How to know when your practice should drop an insurance plan | consulting | ✅ | ✅ | ✅ | ⏳ 35 days |
 | 2027-01-18 | Why doesn't my business come up when someone asks ChatGPT? | websites | ✅ | ✅ | ✅ | ⏳ 42 days |
 | 2027-01-25 | Should you let ChatGPT write your website copy? | websites | ✅ | ✅ | ✅ | ⏳ 49 days |
 | 2027-02-01 | What Google's AI Overviews changed for a local business | websites | ✅ | ✅ | ✅ | ⏳ 56 days |
