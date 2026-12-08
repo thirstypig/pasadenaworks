@@ -28,7 +28,7 @@ slug: zhensuo-guitai-zuoye-chengxu-yao-xie-xialai
 
 **取消、未到診與改約**，原因在於這方面的不一致，病患看得見。請寫下您要求病患提前多久通知、病患臨時取消時櫃檯該怎麼說、未到診如何記錄，以及是否有人會打電話協助重新預約。當某位櫃檯人員通融了另一位嚴格執行的規定時，病患很快就會察覺，而此種不一致最終會以空出的時段反映在預約表上。
 
-**病歷調閱申請**，原因在於這一項涉及法定期限。依據 HIPAA，病患享有調閱其病歷的[權利](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html)，而 HHS 要求受規範實體在 30 個日曆天內對申請作出處理。加州另訂有更短的期限，見於[《健康與安全法典》（Health and Safety Code）第 123110 條](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=123110)，而位於加州的診所必須遵守兩者之中較嚴格的一方。請寫下由誰受理申請、如何確認病患身分、由誰核准提供病歷、診所可以收取哪些費用，以及病歷最遲須在哪一天送出；這個日期應對照現行法條核實，而非依照診所一向的做法。
+**病歷調閱申請**，原因在於這一項涉及法定期限。依據 HIPAA，病患享有調閱其病歷的權利，而[相關法規](https://www.law.cornell.edu/cfr/text/45/164.524)要求受規範實體在收到申請後 30 日內作出處理。加州另訂有更短的期限，見於[《健康與安全法典》（Health and Safety Code）第 123110 條](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=123110)，而位於加州的診所必須遵守兩者之中較嚴格的一方。請寫下由誰受理申請、如何確認病患身分、由誰核准提供病歷、診所可以收取哪些費用，以及病歷最遲須在哪一天送出；這個日期應對照現行法條核實，而非依照診所一向的做法。
 
 **非營業時間的留言與緊急來電**，原因在於無人在場時，語音留言就是診所的聲音。請寫下留言內容說些什麼、緊急來電轉往何處、隔夜的留言在早上如何分類處理以及由誰負責，以及逢假日需要更改留言時該怎麼做。
 

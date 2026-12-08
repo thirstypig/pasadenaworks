@@ -30,7 +30,7 @@ slug: zhensuo-qiantai-liucheng-yao-xie-xialai
 
 **取消、爽约与改约**，原因在于这一环节的不一致对患者而言显而易见。请写明您要求患者提前多久通知、患者临时取消时前台该怎么说、爽约如何记录，以及是否有人会打电话为其重新预约。当一位前台人员豁免了另一位坚持执行的规定时，患者很快便会察觉，而这种不一致最终则由日程表上的空档来承担。
 
-**病历调阅申请**，因为这一项涉及法定期限。根据 HIPAA，患者对其病历享有[查阅权](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html)，而 HHS 要求受保实体在 30 个日历日内处理该申请。加州在[《健康与安全法典》（Health and Safety Code）第 123110 条](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=123110)中另行规定了更短的期限，而位于加州的诊所必须遵守两者之中较严格的那一项。请写明由谁接收申请、如何确认患者身份、由谁批准发放、诊所可以收取多少费用，以及病历最迟必须在哪一天发出；这个日期应当对照现行法规核定，而非沿用诊所一向的做法。
+**病历调阅申请**，因为这一项涉及法定期限。根据 HIPAA，患者对其病历享有查阅权，而[相关法规](https://www.law.cornell.edu/cfr/text/45/164.524)要求受保实体在收到申请后 30 日内作出处理。加州在[《健康与安全法典》（Health and Safety Code）第 123110 条](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=123110)中另行规定了更短的期限，而位于加州的诊所必须遵守两者之中较严格的那一项。请写明由谁接收申请、如何确认患者身份、由谁批准发放、诊所可以收取多少费用，以及病历最迟必须在哪一天发出；这个日期应当对照现行法规核定，而非沿用诊所一向的做法。
 
 **非办公时间留言与紧急来电**，理由是无人在场时，录音留言便代表诊所发声。请写明留言的内容、紧急来电转往何处、夜间留下的讯息在早上如何分类处理以及由谁处理，并写明在节假日需要更改留言时该如何操作。
 
