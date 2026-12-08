@@ -40,7 +40,7 @@ The answer to be alert to is the one that describes a category rather than an ac
 
 This is the sharpest test available to you, principally because it does not depend on your own judgment about value at all. It depends on whether the thing being sold is described as necessary by the people who run the platform.
 
-Google's documentation on its AI features is a useful example, since it is where a great deal of current selling happens. It states that there are "no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary," and specifically that "you don't need to create new machine readable files, AI text files, or markup to appear in these features." An invoice line for AI-specific files or markup, sold as necessary to appear in those features, is contradicted by the vendor's own published position.
+Google's documentation on its AI features is a useful example, since it is where a great deal of current selling happens. It states that "optimizing for generative AI search is optimizing for the search experience, and thus still SEO," and specifically that "You don't need to create new machine readable files, AI text files, markup, or Markdown to appear in Google Search." An invoice line for AI-specific files or markup, sold as necessary to appear in those features, is contradicted by the vendor's own published position.
 
 That does not automatically make the supplier dishonest, and it very often means somebody sold *them* a methodology which they are now passing on in complete sincerity — but sincere and correct are different things, and what you are paying for is correct.
 

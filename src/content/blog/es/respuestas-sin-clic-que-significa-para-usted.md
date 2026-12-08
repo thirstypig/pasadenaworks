@@ -14,7 +14,7 @@ translationKey: answers-without-clicking
 slug: respuestas-sin-clic-que-significa-para-usted
 ---
 
-> **En resumen** — Las búsquedas que terminan sin un clic no constituyen una invención de la IA, y para un consultorio nunca fueron las valiosas. Lo que merece atención es si las preguntas que antes llevaban a alguien hasta su sitio —comparar, decidir, comprobar si usted parece confiable— siguen haciéndolo. El informe de IA generativa de Google contabiliza impresiones y no clics, de modo que medir esto con precisión no resulta posible actualmente, lo cual vuelve más importantes, y no menos, aquellos resultados que sí puede medir.
+> **En resumen** — Las búsquedas que terminan sin un clic no constituyen una invención de la IA, y para un consultorio nunca fueron las valiosas. Lo que merece atención es si las preguntas que antes llevaban a alguien hasta su sitio —comparar, decidir, comprobar si usted parece confiable— siguen haciéndolo. El informe de IA generativa de Google muestra ahora con qué frecuencia la gente hace clic desde una respuesta generada, pero se detiene en la visita, de modo que los resultados de los que realmente vive un consultorio todavía deben medirse de otra manera.
 
 La expresión que circula es "cero clics", y el temor que la sostiene resulta directo: si un buscador responde la pregunta de plano, nadie visita su sitio web, y un sitio web que nadie visita no puede hacer nada por usted.
 
@@ -40,15 +40,15 @@ De modo que la versión más afilada de la preocupación no consiste en si la ge
 
 ## El problema de medición, dicho con honestidad
 
-Existe aquí una limitación perfectamente genuina, y resulta considerablemente preferible conocerla de antemano que descubrirla después de que alguien se la haya vendido disimulada bajo una promesa de resultados.
+La información disponible ha mejorado, y aun así conserva límites que resulta preferible conocer de antemano que descubrir después de que alguien se los haya vendido disimulados bajo una promesa de resultados.
 
-Search Console de Google sí informa sobre las funciones de IA generativa, pero ese informe contabiliza impresiones —la cantidad de veces que se mostraron enlaces a su sitio dentro de una función de ese tipo— y no informa clics ni posición promedio. También combina los Resúmenes de IA con el Modo IA en una sola cifra en lugar de separarlos.
+Search Console de Google informa por separado sobre las funciones de IA generativa, y muestra las impresiones —la cantidad de veces que se mostraron enlaces a su sitio dentro de una función de ese tipo—, los clics y el porcentaje de clics que resulta de comparar ambas cifras. No informa la posición promedio, y combina los Resúmenes de IA con el Modo IA en una sola cifra en lugar de separarlos.
 
-El efecto práctico consiste en que usted puede ver que Google estuvo dispuesto a mostrar su página dentro de una respuesta generada, y no puede ver a partir de ese informe si eso produjo una visita. Quien ofrezca demostrarle que su trabajo aumentó los clics provenientes de funciones de IA está ofreciendo algo que la información disponible actualmente no respalda.
+El efecto práctico consiste en que usted puede ver si Google mostró su página dentro de una respuesta generada y si alguien la siguió, lo cual supone una mejora considerable frente a adivinar. Lo que no puede ver es si esa visita se convirtió en una llamada o en una cita, de modo que quien ofrezca demostrarle que su trabajo le trajo pacientes a través de las funciones de IA está afirmando más de lo que muestra el informe, y conviene pedirle que enseñe las cifras de su propia cuenta.
 
 ## Qué observar en su lugar
 
-Dado que el canal en sí no puede aislarse limpiamente, observe aquello que siempre constituyó la medida real, y obsérvelo por trimestres antes que por semanas.
+Dado que un clic no es un paciente, observe junto a ese informe aquello que siempre constituyó la medida real, y obsérvelo por trimestres antes que por semanas.
 
 Las llamadas telefónicas y las solicitudes de indicaciones registradas en su Perfil de Negocio son las señales más útiles de que dispone la mayoría de los consultorios, precisamente porque capturan a alguien actuando sobre una decisión sin tocar jamás su sitio web. Si esas se mantienen estables mientras las sesiones brutas caen, usted ha perdido visitas que de todos modos no convertían, lo cual constituye un problema distinto y bastante menos alarmante que perder pacientes.
 

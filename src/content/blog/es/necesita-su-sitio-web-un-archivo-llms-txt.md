@@ -24,9 +24,9 @@ La pregunta que merece respuesta resulta más estrecha que el debate que la rode
 
 La documentación de Google sobre funciones de IA resulta inusualmente contundente en este punto, y conviene citarla en lugar de resumirla, porque el resumen es justamente lo que se disputa.
 
-No existen, escribe Google, "requisitos adicionales para aparecer en los Resúmenes de IA ni en el Modo IA, ni son necesarias otras optimizaciones especiales". Acto seguido nombra la categoría de manera directa: "no es necesario crear archivos legibles por máquina, archivos de texto para IA ni marcado para aparecer en estas funciones. Tampoco hay datos estructurados especiales de schema.org que deba añadir".
+Bajo un encabezado que enumera aquello que se puede ignorar, Google nombra el archivo mismo: "No es necesario que crees archivos nuevos legibles por máquinas, archivos de texto de IA, marcas ni Markdown para aparecer en la Búsqueda de Google (incluidas sus capacidades de IA generativa), ya que la Búsqueda de Google no los usa". Añade que mantener un archivo así para otros servicios no supone ningún problema, pero que "Esto no perjudicará ni mejorará la visibilidad o la clasificación de tu sitio en la Búsqueda de Google, ya que la Búsqueda los ignora".
 
-Un archivo de texto para IA situado en la raíz de su dominio es exactamente aquello que esa frase describe. El requisito que Google sí enuncia resulta el corriente —una página "debe estar indexada y ser apta para mostrarse en la Búsqueda de Google con un fragmento"—, que es la misma vara de siempre.
+Un archivo de texto para IA situado en la raíz de su dominio es exactamente aquello que esas frases describen, y Google va más allá de calificarlo de innecesario: afirma que su buscador no lo usa en absoluto. El requisito que Google sí enuncia resulta el corriente —una página "debe estar indexada y ser apta para mostrarse en la Búsqueda de Google con un fragmento"—, que es la misma vara de siempre.
 
 Eso no resuelve toda pregunta sobre el futuro del archivo, y sí resuelve aquella sobre la cual se le está vendiendo algo.
 

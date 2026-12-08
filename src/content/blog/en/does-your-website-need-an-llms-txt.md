@@ -24,9 +24,9 @@ The question worth answering is narrower than the debate around it: does a small
 
 Google's documentation on AI features is unusually blunt on this point, and it is worth quoting rather than summarizing, because the summary is what gets contested.
 
-There are, Google writes, "no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary." It then names the category directly: "you don't need to create new machine readable files, AI text files, or markup to appear in these features. There's also no special schema.org structured data that you need to add."
+Under a heading that lists things you can ignore, Google names the file itself: "You don't need to create new machine readable files, AI text files, markup, or Markdown to appear in Google Search (including its generative AI capabilities), as Google Search itself doesn't use them." It adds that keeping such a file for other services is fine, but that "Doing so will neither harm nor help your site's visibility or rankings in Google Search, as Google Search ignores them."
 
-An AI text file at the root of your domain is the thing that sentence describes. The requirement Google does state is the ordinary one — a page "must be indexed and eligible to be shown in Google Search with a snippet" — which is the same bar it has always been.
+An AI text file at the root of your domain is the thing those sentences describe, and Google has gone further than calling it unnecessary: it says its search does not use it at all. The requirement Google does state is the ordinary one — a page "must be indexed and eligible to be shown in Google Search with a snippet" — which is the same bar it has always been.
 
 That does not settle every question about the file's future, and it does settle the one you are being sold on.
 

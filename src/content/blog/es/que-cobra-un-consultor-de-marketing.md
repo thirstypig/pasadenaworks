@@ -54,7 +54,7 @@ Pregunte qué ocurre en el supuesto de que no funcione, teniendo presente que la
 
 Algunas partidas quedan contradichas por las plataformas a las que dicen servir, y merece la pena detectarlas antes de firmar.
 
-La documentación del propio Google afirma que "no hay requisitos adicionales para aparecer en la Visión general creada por IA ni en el Modo IA. Tampoco existen otras optimizaciones especiales necesarias", y que no hacen falta archivos nuevos legibles por máquinas ni marcado para esas funciones. Una propuesta que cobre por archivos específicos de IA como requisito cobra por algo que la plataforma declara innecesario.
+La documentación del propio Google afirma que "optimizar el contenido para la Búsqueda con IA generativa es optimizar la experiencia de búsqueda y, por lo tanto, sigue siendo SEO", y que no hacen falta archivos nuevos legibles por máquinas ni marcado para aparecer en su buscador, incluidas sus funciones de IA generativa. Una propuesta que cobre por archivos específicos de IA como requisito cobra por algo que la plataforma declara innecesario.
 
 De manera similar, el posicionamiento local se reduce a relevancia, distancia y prominencia según el propio Google, y la distancia no es algo que nadie pueda venderle. Una propuesta que insinúe lo contrario o bien está desinformada o bien cuenta con que usted lo esté.
 

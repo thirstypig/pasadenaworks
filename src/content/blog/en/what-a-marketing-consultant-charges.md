@@ -54,7 +54,7 @@ Ask what happens in the event that it does not work, bearing in mind that the an
 
 Some line items are contradicted by the platforms they claim to serve, and those are worth catching before signing.
 
-Google's own documentation states there are "no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary" and that no new machine-readable files or markup are needed for those features. A proposal charging for AI-specific files as a requirement is charging for something the platform says is unnecessary.
+Google's own documentation states that "optimizing for generative AI search is optimizing for the search experience, and thus still SEO," and that no new machine-readable files or markup are needed to appear in its search, generative AI features included. A proposal charging for AI-specific files as a requirement is charging for something the platform says is unnecessary.
 
 Similarly, local ranking comes down to relevance, distance and prominence by Google's own account, and distance is not something anybody can sell you, so a proposal implying otherwise is either uninformed or counting on you being uninformed.
 

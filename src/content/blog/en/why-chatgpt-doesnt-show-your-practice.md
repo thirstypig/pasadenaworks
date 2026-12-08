@@ -14,7 +14,7 @@ translationKey: chatgpt-business-visibility
 slug: why-chatgpt-doesnt-show-your-practice
 ---
 
-> **TL;DR** — Assistants do not keep a directory of practices to rank. They read the live web when somebody asks, so if your pages are not indexed, or a crawler has been told to stay out, there is nothing for them to find. Google states plainly that appearing in its AI features needs no special files, markup, or optimization beyond ordinary search visibility, and OpenAI documents one specific crawler that controls whether you can be quoted at all. Almost everything being sold as "AI optimization" sits outside those two facts.
+> **TL;DR** — Assistants do not keep a directory of practices to rank. They read the live web when somebody asks, so if your pages are not indexed, or a crawler has been told to stay out, there is nothing for them to find. Google states plainly that optimizing for its AI features is still SEO and needs no special files or markup, and OpenAI documents one specific crawler that controls whether you can be quoted at all. Almost everything being sold as "AI optimization" sits outside those two facts.
 
 A patient who would once have typed "pediatric dentist near me" into Google now asks an assistant instead, and the answer names three practices within a mile of yours without mentioning you at all. Discovering that is unsettling in a particular way, because unlike a search result there is no page two to console yourself with, and the industry that has assembled itself around the problem over the past two years is more than willing to explain it to you on a monthly retainer.
 
@@ -42,7 +42,7 @@ The file controlling all of this is `robots.txt`, which sits at the root of your
 
 Google's documentation on AI features is unusually direct, and it is worth quoting rather than paraphrasing, because so much marketing depends on you not having read it.
 
-There are, Google writes, "no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary." It goes further and names the things you do not need: "you don't need to create new machine readable files, AI text files, or markup to appear in these features. There's also no special schema.org structured data that you need to add."
+From Google's perspective, it writes, "optimizing for generative AI search is optimizing for the search experience, and thus still SEO." It goes further and names the things you do not need: "You don't need to create new machine readable files, AI text files, markup, or Markdown to appear in Google Search (including its generative AI capabilities), as Google Search itself doesn't use them." Nor, it adds, is there any "special schema.org markup you need to add."
 
 The requirement Google does impose is an ordinary one, and a familiar one: to be eligible, a page "must be indexed and eligible to be shown in Google Search with a snippet," which is the same bar any page has had to clear for the better part of a decade.
 
