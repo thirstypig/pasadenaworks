@@ -56,4 +56,4 @@ Si aparecen referencias de asistentes y convierten, anote en qué páginas aterr
 
 La posición realista consiste en que este es un insumo entre varios, que resulta medible a grandes rasgos antes que en detalle, y que un negocio que tome decisiones sobre los grandes rasgos irá mejor que uno esperando una cifra que no va a llegar.
 
-**Fuentes:** [Ayuda de Search Console, Informe "Rendimiento" (resultados de la Búsqueda)](https://support.google.com/webmasters/answer/7576553?hl=es-419) · [Central de la Búsqueda de Google, Funciones potenciadas por IA y tu sitio web](https://developers.google.com/search/docs/appearance/ai-features?hl=es-419)
+**Fuentes:** [Ayuda de Search Console, Informe "Rendimiento" (resultados de la Búsqueda)](https://support.google.com/webmasters/answer/7576553?hl=es-419) · [Central de la Búsqueda de Google, Cómo optimizar tu sitio web para las funciones potenciadas por IA generativa en la Búsqueda de Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es-419)

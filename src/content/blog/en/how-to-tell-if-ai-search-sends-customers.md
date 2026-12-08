@@ -56,4 +56,4 @@ If assistant referrals are appearing and converting, note which pages they land 
 
 The realistic position is that this is one input among several, that it is measurable in outline rather than in detail, and that a business making decisions on the outline will do better than one waiting for a number that is not going to arrive.
 
-**Sources:** [Search Console Help, Performance report (Search results)](https://support.google.com/webmasters/answer/7576553?hl=en) · [Google Search Central, AI Features and Your Website](https://developers.google.com/search/docs/appearance/ai-features?hl=en)
+**Sources:** [Search Console Help, Performance report (Search results)](https://support.google.com/webmasters/answer/7576553?hl=en) · [Google Search Central, Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=en)

@@ -54,7 +54,7 @@ slug: xingxiao-guwen-ruhe-shoufei-mai-dao-de-shi-shenme
 
 有些收費項目，與它們聲稱要服務的那個平台的說法直接牴觸；這些值得在簽字之前抓出來。
 
-Google 自家的文件寫道：「要顯示在 AI 摘要或 AI 模式中，沒有額外的需求條件，也不需要進行其他特殊最佳化」，並且這些功能不需要任何新的機器可讀檔案或標記。一份把「AI 專用檔案」作為必要項來收費的提案，收的是平台明說不必要的那筆錢。
+Google 自家的文件寫道：「針對生成式 AI 搜尋進行最佳化，就是針對搜尋體驗進行最佳化，因此仍屬於 SEO」，而且要出現在其搜尋之中（生成式 AI 功能也包括在內），並不需要任何新的機器可讀檔案或標記。一份把「AI 專用檔案」作為必要項來收費的提案，收的是平台明說不必要的那筆錢。
 
 同樣地，按 Google 自己的說法，在地排名歸結為關聯性、距離與知名度；而距離並不是任何人能賣給您的東西。一份暗示可以的提案，要麼是不了解情況，要麼是指望您不了解情況。
 
@@ -64,4 +64,4 @@ Google 自家的文件寫道：「要顯示在 AI 摘要或 AI 模式中，沒�
 
 這樣的結構花費不高，產出的東西無論後續如何都歸您所有，並且它會告訴您大量訊息：您到底想不想和這個人合作。一位抗拒把診斷單獨賣給您、而想從一份十二個月合約開始的顧問，已經告訴了您：他正在最佳化的是那四種模式中的哪一種。
 
-**參考來源：**[Google 商家檔案說明，改善商家在 Google 本地排名的訣竅](https://support.google.com/business/answer/7091?hl=zh-TW) · [Google 搜尋中心，AI 功能與您的網站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-TW)
+**參考來源：**[Google 商家檔案說明，改善商家在 Google 本地排名的訣竅](https://support.google.com/business/answer/7091?hl=zh-TW) · [Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能進行網站最佳化](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-tw)

@@ -54,7 +54,7 @@ Pregunte qué ocurre en el supuesto de que no funcione, teniendo presente que la
 
 Algunas partidas quedan contradichas por las plataformas a las que dicen servir, y merece la pena detectarlas antes de firmar.
 
-La documentación del propio Google afirma que "no hay requisitos adicionales para aparecer en la Visión general creada por IA ni en el Modo IA. Tampoco existen otras optimizaciones especiales necesarias", y que no hacen falta archivos nuevos legibles por máquinas ni marcado para esas funciones. Una propuesta que cobre por archivos específicos de IA como requisito cobra por algo que la plataforma declara innecesario.
+La documentación del propio Google afirma que "optimizar el contenido para la Búsqueda con IA generativa es optimizar la experiencia de búsqueda y, por lo tanto, sigue siendo SEO", y que no hacen falta archivos nuevos legibles por máquinas ni marcado para aparecer en su buscador, incluidas sus funciones de IA generativa. Una propuesta que cobre por archivos específicos de IA como requisito cobra por algo que la plataforma declara innecesario.
 
 De manera similar, el posicionamiento local se reduce a relevancia, distancia y prominencia según el propio Google, y la distancia no es algo que nadie pueda venderle. Una propuesta que insinúe lo contrario o bien está desinformada o bien cuenta con que usted lo esté.
 
@@ -64,4 +64,4 @@ A la mayoría de los negocios pequeños les sirve mejor un diagnóstico pagado p
 
 Esa estructura cuesta poco, produce algo que usted conserva al margen de lo que ocurra después, y le dice muchísimo sobre si quiere trabajar con esta persona. Un consultor que se resiste a vender un diagnóstico, y quiere empezar con un contrato de doce meses, le ha indicado cuál de los cuatro modelos está optimizando.
 
-**Fuentes:** [Ayuda de Perfil de Negocio de Google, Sugerencias para mejorar tu ranking local en Google](https://support.google.com/business/answer/7091?hl=es-419) · [Central de la Búsqueda de Google, Funciones potenciadas por IA y tu sitio web](https://developers.google.com/search/docs/appearance/ai-features?hl=es-419)
+**Fuentes:** [Ayuda de Perfil de Negocio de Google, Sugerencias para mejorar tu ranking local en Google](https://support.google.com/business/answer/7091?hl=es-419) · [Central de la Búsqueda de Google, Cómo optimizar tu sitio web para las funciones potenciadas por IA generativa en la Búsqueda de Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es-419)

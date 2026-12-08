@@ -14,7 +14,7 @@ translationKey: answers-without-clicking
 slug: answers-without-clicking-what-it-means
 ---
 
-> **TL;DR** — Searches that end without a click are not an invention of AI, and for a practice they were never the valuable ones. What deserves attention is whether the questions that used to bring somebody to your site — the comparing, the deciding, the checking whether you seem trustworthy — still do. Google's generative AI report counts impressions and not clicks, so measuring this precisely is not currently possible, which makes the outcomes you can measure more important rather than less.
+> **TL;DR** — Searches that end without a click are not an invention of AI, and for a practice they were never the valuable ones. What deserves attention is whether the questions that used to bring somebody to your site — the comparing, the deciding, the checking whether you seem trustworthy — still do. Google's generative AI report now shows how often people click through from an AI answer, but it stops at the visit, so the outcomes a practice actually lives on still have to be measured another way.
 
 The phrase doing the rounds is "zero-click," and the fear behind it is straightforward: if a search engine answers the question outright, nobody visits your website, and a website that nobody visits cannot do anything for you.
 
@@ -40,15 +40,15 @@ So the sharper version of the worry is not whether people are clicking less. It 
 
 ## The measurement problem, stated honestly
 
-There is a genuine limitation here, and it is better to know about it than to be sold around it.
+The reporting has improved, and it still has limits that are better known than sold around.
 
-Google's Search Console does report on generative AI features, but that report counts impressions — the number of times links to your site were shown inside such a feature — and it does not report clicks or average position. It also combines AI Overviews and AI Mode into a single figure rather than separating them.
+Google's Search Console reports on generative AI features separately, showing impressions (the number of times links to your site were shown inside such a feature), clicks, and the click-through rate between them. It does not report average position, and it combines AI Overviews and AI Mode into a single figure rather than separating them.
 
-The practical effect is that you can see Google was willing to show your page inside an AI answer, and you cannot see from that report whether it produced a visit. Anybody offering to prove that their work increased your clicks from AI features is offering something the available reporting does not currently support.
+The practical effect is that you can see whether Google showed your page inside an AI answer and whether anybody followed it, which is a considerable improvement on guessing. What you cannot see is whether that visit became a telephone call or an appointment, so anybody offering to prove that their work brought you patients through AI features is claiming more than the report shows, and should be asked to show the figures from your own account.
 
 ## What to watch instead
 
-Since the channel itself cannot be isolated cleanly, watch the things that were always the real measures, and watch them over quarters rather than weeks.
+Since a click is not a patient, watch the things that were always the real measures alongside that report, and watch them over quarters rather than weeks.
 
 Telephone calls and direction requests recorded on your Google Business Profile are the most useful signals available to most practices, precisely because they capture somebody acting on a decision without ever touching your website. If those hold steady while raw sessions fall, you have lost visits that were not converting anyway, which is a different and much less alarming problem than losing patients.
 
@@ -62,4 +62,4 @@ Keep the factual questions answered accurately wherever they get answered — yo
 
 The businesses hurt by this shift are largely the ones whose traffic was always informational and never commercial. If somebody's living depended on being the page that told strangers what time it gets dark, that is a real loss. For a practice that people choose and then visit, the decision was never made on your website; it was only informed there, and it still is.
 
-**Sources:** [Search Console Help, Generative AI performance report](https://support.google.com/webmasters/answer/16984139) · [Google Search Central, AI Features and Your Website](https://developers.google.com/search/docs/appearance/ai-features)
+**Sources:** [Search Console Help, Generative AI performance report](https://support.google.com/webmasters/answer/16984139) · [Google Search Central, Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)

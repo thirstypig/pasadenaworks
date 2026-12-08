@@ -60,4 +60,4 @@ slug: dang-ai-zhushou-nongcuo-le-nide-yingye-xinxi
 
 而这指向的结论，与本站多数文章相同：把商家资料修对、把网站修对、把那三个登着错误号码的名录站修对。这项工作会顺带修正那些助手；因为它们读的，正是这些来源。
 
-**参考来源：**[皮尤研究中心，当搜索结果中出现 AI 摘要时，Google 用户更不容易点击链接（英文）](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) · [Google 搜索中心，AI 功能和您的网站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-CN)
+**参考来源：**[皮尤研究中心，当搜索结果中出现 AI 摘要时，Google 用户更不容易点击链接（英文）](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) · [Google 搜索中心，针对 Google 搜索的生成式 AI 功能优化您的网站](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-cn)

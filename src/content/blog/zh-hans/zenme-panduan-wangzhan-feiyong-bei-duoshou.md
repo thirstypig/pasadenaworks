@@ -40,7 +40,7 @@ slug: zenme-panduan-wangzhan-feiyong-bei-duoshou
 
 这是您手上最锋利的一项检验，主要是因为它完全不依赖您自己对"价值"的判断，而只取决于所售之物是否被运营这个平台的人描述为必要。
 
-Google 关于其 AI 功能的文档就是一个有用的例子，因为当下相当多的推销正是围绕这里展开的。Google 明确写道，"无需满足任何其他要求即可在 AI 概览或 AI 模式中显示，也无需进行其他特殊优化"，并且明确指出："您无需创建新的机器可读文件、AI 文本文件或标记，即可在这些功能中显示内容。"一条以"为在这些功能中出现所必需"为名义、针对 AI 专用文件或标记收费的账单条目，与这家厂商自己公开的立场直接相抵触。
+Google 关于其 AI 功能的文档就是一个有用的例子，因为当下相当多的推销正是围绕这里展开的。Google 明确写道，"针对生成式 AI 搜索体验进行优化就是针对搜索体验进行优化，因此仍然属于 SEO"，并且明确指出："您无需为了在 Google 搜索结果（包括其生成式 AI 功能）中占有一席之地，而专门创建新的机器可读文件、AI 文本文件、标记或 Markdown。"一条以"为在这些功能中出现所必需"为名义、针对 AI 专用文件或标记收费的账单条目，与这家厂商自己公开的立场直接相抵触。
 
 这并不自动意味着服务商不诚实，并且很多时候意味着有人先把一套方法论卖给了*他们*，如今他们只是完全真诚地转述而已；但真诚与正确是两回事，而您花钱买的是正确。
 
@@ -62,4 +62,4 @@ Google 关于其 AI 功能的文档就是一个有用的例子，因为当下相
 
 如果这四点都成立，那么即使价格高于别人，它也很可能是公道的。如果一点都不成立，那么即使价格很低，它也太贵了，因为您买到的是一套安排而非一项服务，而那套安排才是昂贵的部分。
 
-**参考来源：**[Google 搜索中心，AI 功能和您的网站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-CN) · [Google 商家资料帮助，申请商家资料的所有权](https://support.google.com/business/answer/4566671?hl=zh-CN)
+**参考来源：**[Google 搜索中心，针对 Google 搜索的生成式 AI 功能优化您的网站](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-cn) · [Google 商家资料帮助，申请商家资料的所有权](https://support.google.com/business/answer/4566671?hl=zh-CN)

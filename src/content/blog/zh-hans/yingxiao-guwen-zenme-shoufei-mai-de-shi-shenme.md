@@ -54,7 +54,7 @@ slug: yingxiao-guwen-zenme-shoufei-mai-de-shi-shenme
 
 有些收费项目，与它们声称要服务的那个平台的说法直接相抵触；这些值得在签字之前抓出来。
 
-Google 自家的文档写道："无需满足任何其他要求即可在 AI 概览或 AI 模式中显示，也无需进行其他特殊优化"，并且这些功能不需要任何新的机器可读文件或标记。一份把"AI 专用文件"作为必要项来收费的方案，收的是平台明说不必要的那笔钱。
+Google 自家的文档写道："针对生成式 AI 搜索体验进行优化就是针对搜索体验进行优化，因此仍然属于 SEO"，并且要出现在其搜索中（包括生成式 AI 功能在内），不需要任何新的机器可读文件或标记。一份把"AI 专用文件"作为必要项来收费的方案，收的是平台明说不必要的那笔钱。
 
 同样地，按 Google 自己的说法，本地排名归结为相关性、距离与知名度；而距离并不是任何人能卖给您的东西。一份暗示可以的方案，要么是不了解情况，要么是指望您不了解情况。
 
@@ -64,4 +64,4 @@ Google 自家的文档写道："无需满足任何其他要求即可在 AI 概�
 
 这样的结构花费不高，产出的东西无论后续如何都归您所有，并且它会告诉您大量信息：您到底想不想和这个人合作。一位抗拒把诊断单独卖给您、而想从一份十二个月的合约开始的顾问，已经告诉了您：他正在优化的是那四种模式中的哪一种。
 
-**参考来源：**[Google 商家资料帮助，提升 Google 上本地搜索排名的技巧](https://support.google.com/business/answer/7091?hl=zh-CN) · [Google 搜索中心，AI 功能和您的网站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-CN)
+**参考来源：**[Google 商家资料帮助，提升 Google 上本地搜索排名的技巧](https://support.google.com/business/answer/7091?hl=zh-CN) · [Google 搜索中心，针对 Google 搜索的生成式 AI 功能优化您的网站](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-cn)

@@ -14,7 +14,7 @@ translationKey: chatgpt-business-visibility
 slug: por-que-chatgpt-no-encuentra-su-consultorio
 ---
 
-> **En resumen** — Los asistentes no guardan un directorio de consultorios que puedan ordenar. Leen la web en vivo cuando alguien pregunta, de modo que si sus páginas no están indexadas, o si a algún rastreador se le indicó que no entrara, sencillamente no hay nada que encontrar. Google afirma con claridad que aparecer en sus funciones de IA no exige archivos especiales, marcado adicional ni optimización alguna más allá de la visibilidad habitual en el buscador, y OpenAI documenta un rastreador concreto que determina si a usted se le puede citar. Casi todo lo que se vende como "optimización para IA" queda fuera de esos dos hechos.
+> **En resumen** — Los asistentes no guardan un directorio de consultorios que puedan ordenar. Leen la web en vivo cuando alguien pregunta, de modo que si sus páginas no están indexadas, o si a algún rastreador se le indicó que no entrara, sencillamente no hay nada que encontrar. Google afirma con claridad que optimizar para sus funciones de IA sigue siendo SEO y no exige archivos ni marcado especiales, y OpenAI documenta un rastreador concreto que determina si a usted se le puede citar. Casi todo lo que se vende como "optimización para IA" queda fuera de esos dos hechos.
 
 Un paciente que antes habría escrito "dentista pediátrico cerca de mí" en Google ahora se lo pregunta a un asistente, y la respuesta nombra tres consultorios a menos de dos kilómetros del suyo sin mencionarlo a usted. Descubrir eso inquieta de una manera particular, porque a diferencia de un resultado de búsqueda no existe una segunda página con la que consolarse, y la industria que se ha formado alrededor del problema durante los últimos dos años está más que dispuesta a explicárselo mediante una cuota mensual.
 
@@ -42,7 +42,7 @@ El archivo que controla todo esto es `robots.txt`, que reside en la raíz de su 
 
 La documentación de Google sobre funciones de IA es inusualmente directa, y conviene citarla en lugar de parafrasearla, porque buena parte del marketing depende de que usted no la haya leído.
 
-No existen, escribe Google, "requisitos adicionales para aparecer en las Vistas Generales de IA (AI Overviews) ni en el Modo IA, ni son necesarias otras optimizaciones especiales". Va más lejos y nombra aquello que usted no necesita: "no es necesario crear archivos legibles por máquina, archivos de texto para IA ni marcado para aparecer en estas funciones. Tampoco hay datos estructurados especiales de schema.org que deba añadir".
+"Desde la perspectiva de la Búsqueda de Google", escribe, "optimizar el contenido para la Búsqueda con IA generativa es optimizar la experiencia de búsqueda y, por lo tanto, sigue siendo SEO". Va más lejos y nombra aquello que usted no necesita: "No es necesario que crees archivos nuevos legibles por máquinas, archivos de texto de IA, marcas ni Markdown para aparecer en la Búsqueda de Google (incluidas sus capacidades de IA generativa), ya que la Búsqueda de Google no los usa". Tampoco, añade, "hay ningún lenguaje de marcado especial de schema.org que debas agregar".
 
 El requisito que Google sí impone es corriente, y además conocido: para ser elegible, una página "debe estar indexada y ser apta para mostrarse en la Búsqueda de Google con un fragmento", que es la misma vara que cualquier página ha tenido que superar durante casi una década.
 
@@ -62,4 +62,4 @@ Empiece por su propio `robots.txt`, confirmando que nada en él bloquee a los ra
 
 Nada de lo anterior constituye propiamente una estrategia, y nada de ello cuesta más que una tarde de trabajo dedicada exclusivamente a comprobaciones elementales. Es el piso poco vistoso bajo un tema que ha atraído una cantidad notable de ruido costoso, y la mayoría de los consultorios ausentes de estas respuestas faltan por un motivo que figura en algún punto de esa lista.
 
-**Fuentes:** [OpenAI, Descripción general de los rastreadores de OpenAI](https://developers.openai.com/api/docs/bots) · [Google Search Central, Funciones de IA y su sitio web](https://developers.google.com/search/docs/appearance/ai-features?hl=es-419)
+**Fuentes:** [OpenAI, Descripción general de los rastreadores de OpenAI](https://developers.openai.com/api/docs/bots) · [Central de la Búsqueda de Google, Cómo optimizar tu sitio web para las funciones potenciadas por IA generativa en la Búsqueda de Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es-419)

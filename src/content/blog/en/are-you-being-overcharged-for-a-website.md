@@ -40,7 +40,7 @@ The answer to be alert to is the one that describes a category rather than an ac
 
 This is the sharpest test available to you, principally because it does not depend on your own judgment about value at all. It depends on whether the thing being sold is described as necessary by the people who run the platform.
 
-Google's documentation on its AI features is a useful example, since it is where a great deal of current selling happens. It states that there are "no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary," and specifically that "you don't need to create new machine readable files, AI text files, or markup to appear in these features." An invoice line for AI-specific files or markup, sold as necessary to appear in those features, is contradicted by the vendor's own published position.
+Google's documentation on its AI features is a useful example, since it is where a great deal of current selling happens. It states that "optimizing for generative AI search is optimizing for the search experience, and thus still SEO," and specifically that "You don't need to create new machine readable files, AI text files, markup, or Markdown to appear in Google Search." An invoice line for AI-specific files or markup, sold as necessary to appear in those features, is contradicted by the vendor's own published position.
 
 That does not automatically make the supplier dishonest, and it very often means somebody sold *them* a methodology which they are now passing on in complete sincerity — but sincere and correct are different things, and what you are paying for is correct.
 
@@ -62,4 +62,4 @@ You should be able to say, in one sentence and without looking anything up, what
 
 If all four are true, the price is very likely fair even if it is higher than somebody else's. If none of them are, the price is too high even if it is low, because you are buying an arrangement rather than a service, and the arrangement is the expensive part.
 
-**Sources:** [Google Search Central, AI Features and Your Website](https://developers.google.com/search/docs/appearance/ai-features) · [Google Business Profile Help, Request ownership of a profile](https://support.google.com/business/answer/4566671?hl=en)
+**Sources:** [Google Search Central, Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) · [Google Business Profile Help, Request ownership of a profile](https://support.google.com/business/answer/4566671?hl=en)

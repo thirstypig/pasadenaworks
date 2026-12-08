@@ -56,4 +56,4 @@ Google 清單上有一項特別值得診所留意：它警告不要在網路上�
 
 任何把 GEO 當作一門獨立學問來兜售的人，都應當被請去指出文件所在；而這項請求最可能帶來的結果，是一份對這項工作更為克制、也更為準確的描述。對診所經營者而言，這是個好結果，而取得它的代價，不過是在簽約之前先問一個問題。
 
-**參考來源：**[Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能最佳化您的網站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-TW) · [Google 搜尋中心，Google 搜尋對使用第三方 SEO 工具、服務與建議的指南](https://developers.google.com/search/docs/fundamentals/third-party-seo?hl=zh-TW) · [Search Console 說明，生成式 AI 成效報表](https://support.google.com/webmasters/answer/16984139?hl=zh-TW)
+**參考來源：**[Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能進行網站最佳化](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-tw) · [Google 搜尋中心，Google 搜尋對使用第三方 SEO 工具、服務與建議的指南](https://developers.google.com/search/docs/fundamentals/third-party-seo?hl=zh-TW) · [Search Console 說明，生成式 AI 成效報表](https://support.google.com/webmasters/answer/16984139?hl=zh-TW)

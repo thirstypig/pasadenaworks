@@ -70,4 +70,4 @@ slug: seo-daodi-yinggai-hua-duoshao-qian
 
 倘若您希望在签约之前，就某份方案听取一个不带利害关系的第二意见，那正是[诊所经营诊断](/zh-hans/fuwu/jingying-zhenduan/)所涵盖的内容之一；而有时诚实的结论是，这份方案照原样就没有问题。
 
-**来源：** [Google 搜索中心，您是否需要 SEO？](https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=en) · [Google 商家资料帮助，提升您在 Google 上的本地排名的技巧](https://support.google.com/business/answer/7091?hl=en) · [Google 搜索中心，针对 Google 搜索中的生成式 AI 功能优化您的网站](https://developers.google.com/search/docs/appearance/ai-features?hl=en)
+**来源：** [Google 搜索中心，您是否需要 SEO？](https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=en) · [Google 商家资料帮助，提升您在 Google 上的本地排名的技巧](https://support.google.com/business/answer/7091?hl=en) · [Google 搜索中心，针对 Google 搜索的生成式 AI 功能优化您的网站](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-cn)
