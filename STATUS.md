@@ -30,7 +30,7 @@ Four-language marketing site for Pasadena Works, a consultancy for independent h
 - Readability scorer fixes; MASTER-PORTS.md no longer published.
 
 ## In progress
-- Re-aiming scheduled posts in date order, meant to stay ~8 weeks ahead. Behind: 10-26, 11-02, 11-09 and 11-23 went live un-adapted. Rose Parade (moved 12-07 → 12-14 to fill the held online-store slot), Lunar New Year (01-04) and the 01-11 post (now "when to drop an insurance plan" — commercial plans only, never declining patients) are re-aimed at practices in all four languages as of 2026-12-07. Next: 01-18 and 01-25 ChatGPT, 02-01 AI Overviews.
+- Re-aiming scheduled posts in date order, meant to stay ~8 weeks ahead. Behind: 10-26, 11-02, 11-09 and 11-23 went live un-adapted. Rose Parade (moved 12-07 → 12-14 to fill the held online-store slot), Lunar New Year (01-04), the 01-11 post (now "when to drop an insurance plan" — commercial plans only, never declining patients) the two ChatGPT posts (01-18, 01-25: NPI/insurer-directory corroboration; clinician review and no patient data in chat) and the two AI-search posts (02-01 AI Overviews, 02-08 zero-click) are re-aimed at practices in all four languages as of 2026-12-07, which puts the queue back at eight weeks ahead. Next: the two REPLACE posts (online booking and intake on 12-21, written front-desk procedures on 12-28).
 
 ## Open bugs / known issues
 - "How to fire a customer" (11-16) and "online store" (12-14) are held as drafts (PR #101); neither REPLACE post has been written. The 11-16 slot passed empty.

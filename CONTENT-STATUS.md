@@ -33,9 +33,9 @@ English-only (its translations missed the date) · ✏️ draft, will not publis
 | 2026-12-14 | Rose Parade week: what a Pasadena practice should check before New Year's | websites | ✅ | ✅ | ✅ | ⏳ 7 days |
 | 2027-01-04 | Lunar New Year at a San Gabriel Valley practice: hours, schedules and patients | websites | ✅ | ✅ | ✅ | ⏳ 28 days |
 | 2027-01-11 | How to know when your practice should drop an insurance plan | consulting | ✅ | ✅ | ✅ | ⏳ 35 days |
-| 2027-01-18 | Why doesn't my business come up when someone asks ChatGPT? | websites | ✅ | ✅ | ✅ | ⏳ 42 days |
-| 2027-01-25 | Should you let ChatGPT write your website copy? | websites | ✅ | ✅ | ✅ | ⏳ 49 days |
-| 2027-02-01 | What Google's AI Overviews changed for a local business | websites | ✅ | ✅ | ✅ | ⏳ 56 days |
+| 2027-01-18 | Why doesn't my practice come up when someone asks ChatGPT? | websites | ✅ | ✅ | ✅ | ⏳ 42 days |
+| 2027-01-25 | Should you let ChatGPT write your practice's website copy? | websites | ✅ | ✅ | ✅ | ⏳ 49 days |
+| 2027-02-01 | What Google's AI Overviews changed for a local practice | websites | ✅ | ✅ | ✅ | ⏳ 56 days |
 | 2027-02-08 | People are getting answers without clicking. What that means for you. | websites | ✅ | ✅ | ✅ | ⏳ 63 days |
 | 2027-02-15 | What a physician's website actually needs | websites | ✅ | ✅ | ✅ | ⏳ 70 days |
 | 2027-02-22 | Local SEO for medical practices | websites | ✅ | ✅ | ✅ | ⏳ 77 days |
