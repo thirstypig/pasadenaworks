@@ -27,10 +27,10 @@ English-only (its translations missed the date) · ✏️ draft, will not publis
 | 2026-10-26 | Are Google Ads worth it for a small business? | websites | ✅ | ✅ | ✅ | ✅ live |
 | 2026-11-02 | What to do when your website traffic drops | websites | ✅ | ✅ | ✅ | ✅ live |
 | 2026-11-09 | Which service should you stop offering? | consulting | ✅ | ✅ | ✅ | ✅ live |
-| 2026-11-16 | How to fire a customer without burning the relationship | consulting | ✅ | ✅ | ✅ | ✏️ draft |
 | 2026-11-23 | Should you redesign your website, or just fix what's broken? | websites | ✅ | ✅ | ✅ | ✅ live |
-| 2026-12-14 | Do you need an online store, or just a way to take orders? | websites | ✅ | ✅ | ✅ | ✏️ draft |
 | 2026-12-14 | Rose Parade week: what a Pasadena practice should check before New Year's | websites | ✅ | ✅ | ✅ | ⏳ 7 days |
+| 2026-12-21 | Does your practice need online booking, or just better intake forms? | digitize | ✅ | ✅ | ✅ | ⏳ 14 days |
+| 2026-12-28 | Your front desk runs on memory. Write it down. | digitize | ✅ | ✅ | ✅ | ⏳ 21 days |
 | 2027-01-04 | Lunar New Year at a San Gabriel Valley practice: hours, schedules and patients | websites | ✅ | ✅ | ✅ | ⏳ 28 days |
 | 2027-01-11 | How to know when your practice should drop an insurance plan | consulting | ✅ | ✅ | ✅ | ⏳ 35 days |
 | 2027-01-18 | Why doesn't my practice come up when someone asks ChatGPT? | websites | ✅ | ✅ | ✅ | ⏳ 42 days |
@@ -39,7 +39,7 @@ English-only (its translations missed the date) · ✏️ draft, will not publis
 | 2027-02-08 | People are getting answers without clicking. What that means for you. | websites | ✅ | ✅ | ✅ | ⏳ 63 days |
 | 2027-02-15 | What a physician's website actually needs | websites | ✅ | ✅ | ✅ | ⏳ 70 days |
 | 2027-02-22 | Local SEO for medical practices | websites | ✅ | ✅ | ✅ | ⏳ 77 days |
-| 2027-03-01 | What AI is genuinely good at for a small business, and what it isn't | consulting | ✅ | ✅ | ✅ | ⏳ 84 days |
+| 2027-03-01 | What AI is genuinely good at in a practice's office, and what it isn't | digitize | ✅ | ✅ | ✅ | ⏳ 84 days |
 | 2027-03-08 | Who actually owns your website? | consulting | ✅ | ✅ | ✅ | ⏳ 91 days |
 | 2027-03-15 | What to do when your web developer stops answering | consulting | ✅ | ✅ | ✅ | ⏳ 98 days |
 | 2027-03-22 | How to show up in ChatGPT, Claude, Gemini and Perplexity answers | websites | ✅ | ✅ | ✅ | ⏳ 105 days |
