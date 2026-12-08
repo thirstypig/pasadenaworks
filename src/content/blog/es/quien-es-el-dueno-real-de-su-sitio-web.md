@@ -1,61 +1,76 @@
 ---
-title: ¿Quién es el dueño real de su sitio web?
-description: 'No es una sola cosa, son cuatro, y cada una puede pertenecer a alguien distinto. La mayoría de los propietarios lo descubre en el peor momento posible.'
+title: '¿Quién es el dueño real del sitio web de su consultorio?'
+description: 'No es una sola cosa sino varias, y cada una puede pertenecer a alguien distinto: la agencia, el proveedor de software o el consultorio. La mayoría de los consultorios lo descubre en el peor momento posible.'
 pubDate: 2027-03-08T00:00:00.000Z
 pillar: consulting
-targetKeyword: quien es el dueno de mi sitio web
+targetKeyword: quién es el dueño del sitio web de mi consultorio
 author: Pasadena Works
 tags:
   - propiedad
-  - sitios web
+  - administración del consultorio
+  - hipaa
 draft: false
 locale: es
 translationKey: who-owns-your-website
 slug: quien-es-el-dueno-real-de-su-sitio-web
 ---
 
-> **En resumen** — Lo que la gente llama "mi sitio web" son al menos cuatro cosas separadas: el nombre de dominio, la cuenta de alojamiento, los archivos y el contenido, y el Perfil de Negocio de Google que le envía la mayoría de sus clientes. Cada una puede estar registrada a nombre de una parte distinta, y quien construyó el sitio con frecuencia controla dos o tres de ellas. Nada de esto es siniestro por defecto, y todo ello conviene establecerlo mientras todo el mundo siga en buenos términos.
+> **En resumen** — Lo que un consultorio llama "nuestro sitio web" son al menos cuatro cosas separadas: el nombre de dominio, la cuenta de alojamiento, los archivos y el contenido, y el Perfil de Negocio de Google, donde muchos pacientes nuevos lo encuentran primero. El sitio de un consultorio suele construirlo una agencia de marketing dental o médico, o viene incluido en la suscripción de un proveedor de software, y quien lo construyó con frecuencia controla dos o tres de esas piezas conforme a un contrato que quizá nadie en el consultorio haya leído con atención. Si el sitio recopila información de pacientes, surge una quinta pregunta: quién guarda esos datos y qué pasa con ellos cuando termina el acuerdo. Nada de esto es siniestro de por sí, y todo ello conviene establecerlo mientras todos sigan en buenos términos.
 
-Casi nadie hace esta pregunta mientras las cosas van bien, que es precisamente la razón por la que acaba resultando cara. La pregunta aparece cuando una relación termina, cuando alguien deja de responder, o cuando un negocio quiere cambiar de proveedor y descubre que cambiar no depende enteramente de él.
+Casi ningún consultorio se hace esta pregunta mientras las cosas van bien, que es precisamente la razón por la que acaba resultando cara. La pregunta aparece cuando termina un contrato de marketing, cuando la persona que construyó el sitio deja de responder, o cuando el consultorio quiere cambiar de proveedor y descubre que irse no depende enteramente de él.
 
-La parte tranquilizadora consiste en que la respuesta resulta enteramente averiguable en una tarde, y establecerla no cuesta nada más allá del tiempo dedicado a mirar.
+Lo tranquilizador es que la respuesta puede averiguarse en una tarde, y establecerla no cuesta nada más allá del tiempo que se dedica a buscar.
+
+## Cómo suele llegar a existir el sitio web de un consultorio
+
+La mayoría de los consultorios independientes no encargó un sitio web como lo haría una tienda, sino que, con más frecuencia, el sitio llegó como parte de otra cosa. Puede haber venido de una agencia de marketing especializada en consultorios dentales o médicos que construye el sitio como parte de una iguala mensual, de un proveedor de software de administración o de expediente clínico electrónico que ofrece un sitio web junto con su programa, o de un pariente de la administradora que lo montó como favor hace años.
+
+Cada uno de esos arreglos puede ser perfectamente razonable, y cada uno tiende a dejar las cuentas dondequiera que a quien construyó el sitio le resultó cómodo ponerlas. Una agencia que atiende a docenas de consultorios bien puede registrar el dominio de cada cliente en su propia cuenta, porque así le resulta más fácil a la agencia. El contrato puede decir con claridad qué pasa con el dominio y el diseño cuando el consultorio deja de pagar, o puede no decir nada en absoluto. La cláusula de terminación es la que conviene leer, y vale la pena leerla antes de que termine la relación, mientras una pregunta sobre ella sigue siendo solo una pregunta.
 
 ## Cuatro cosas, no una
 
-El modelo mental responsable de la mayor parte de la dificultad trata un sitio web como una posesión única e indivisible, comparable a una furgoneta de reparto. En la práctica se trata de un conjunto de acuerdos separados que resultan apuntar unos a otros.
+El modelo mental responsable de la mayor parte de las dificultades trata un sitio web como una sola posesión, comparable al sillón dental, cuando en la práctica constituye un conjunto de arreglos separados que resultan apuntar unos a otros.
 
-**El nombre de dominio** es la dirección, y está registrado a nombre de alguien ante un registrador. Quien figure como titular es la parte con autoridad sobre él, lo cual incluye la autoridad para trasladarlo a otro sitio o para dejar que caduque. Este es el elemento más importante de la lista, porque un negocio que pierde su dominio pierde su correo electrónico, su historial de búsqueda y cada enlace que alguien le haya hecho jamás.
+**El nombre de dominio** es la dirección, y está registrado a nombre de alguien ante un registrador. Quien figura como titular tiene autoridad sobre él, incluida la autoridad para trasladarlo a otro lugar o dejarlo caducar. Este es el elemento más importante de la lista, porque un consultorio que pierde su dominio pierde su correo electrónico, su historial en los buscadores y cada enlace que un consultorio que le refiere pacientes, un directorio o un paciente haya hecho alguna vez hacia él.
 
-**La cuenta de alojamiento** es la máquina donde los archivos residen físicamente, y se factura a alguien que puede en consecuencia alterar lo que se sirve, o dejar de pagar por completo, con bastante independencia de quien controle el dominio.
+**La cuenta de alojamiento** es el servidor en el que residen físicamente los archivos, y se le factura a alguien que, en consecuencia, puede alterar lo que se muestra, o dejar de pagar por completo, con total independencia de quien controle el dominio.
 
-**Los archivos y el contenido** —el diseño, el código, las fotografías, las palabras— constituyen su propia cuestión, gobernada por lo que diga su contrato y, en ausencia de este, por bastante menos de lo que la mayoría supone.
+**Los archivos y el contenido** —el diseño, el código, las fotografías de su oficina y de su personal, los textos que describen sus servicios— constituyen una cuestión aparte, regida por lo que diga su contrato y, a falta de él, por bastante menos de lo que la mayoría supone. Los contratos de las agencias en particular a veces le conceden al consultorio una licencia sobre el diseño mientras dure la iguala, en lugar de transferírselo, y esa distinción solo importa el día en que usted se va.
 
-**El Perfil de Negocio de Google** es el cuarto, y para un negocio con ubicación física resulta con frecuencia el más valioso de los cuatro, porque es donde viven la ficha del mapa, las reseñas y el número de teléfono, y mantiene su propia noción separada de quién es su propietario, independiente de todo lo demás en esta lista.
+**El Perfil de Negocio de Google** es la cuarta, y para un consultorio con frecuencia es la más valiosa de las cuatro, porque ahí viven la ficha en el mapa, las reseñas, el horario y el número de teléfono. Mantiene su propio registro independiente de quién figura como propietario, y un consultorio de grupo puede tener más de uno. Las [directrices](https://support.google.com/business/answer/3038177?hl=es-419) de Google permiten que un médico o dentista que atiende pacientes directamente tenga un perfil propio, separado del perfil del consultorio para esa ubicación, de modo que una oficina con tres dentistas puede tener cuatro fichas, cada una con su propio propietario.
 
-Un proveedor que controle los cuatro no se está comportando necesariamente mal, dado que muy a menudo es sencillamente como se configuraron las cosas un martes por la tarde hace tres años, por alguien que intentaba ser útil y avanzar deprisa.
+Una agencia que controla las cuatro no se está portando mal necesariamente, ya que muy a menudo así es simplemente como lo dejó configurado alguien que quería ayudar y trabajaba deprisa.
+
+## La quinta pregunta: adónde va la información de los pacientes
+
+Si el sitio no hace más que describir el consultorio, los cuatro elementos anteriores constituyen todo el inventario. Muchos sitios de consultorios hacen ahora algo más, sin embargo: un formulario para solicitar cita, un formulario de admisión para pacientes nuevos, o un formulario de seguro que pide la fecha de nacimiento, el número de afiliado o el motivo de la consulta.
+
+En cuanto un formulario recopila ese tipo de información en nombre del consultorio, la empresa que la recibe y la almacena es muy probablemente un socio comercial conforme a HIPAA, porque la [definición](https://www.law.cornell.edu/cfr/text/45/160.103) del reglamento abarca a cualquiera que "crea, recibe, mantiene o transmite" información de salud protegida para una entidad cubierta. Un socio comercial necesita un contrato por escrito con el consultorio antes de manejar esa información, y ese contrato también debe indicar qué ocurre al final: el [reglamento](https://www.law.cornell.edu/cfr/text/45/164.504) exige que el socio comercial, al terminar la relación y cuando sea factible, devuelva o destruya la información de salud protegida que conserve.
+
+De ello se derivan dos consecuencias prácticas. Primero, averigüe si existe un contrato de socio comercial (BAA) firmado con cada proveedor al que los formularios de su sitio envían datos, incluida la agencia si los envíos pasan por sus sistemas. Segundo, observe que "devolver o destruir" incluye la destrucción, que cumple con el reglamento sin entregarle a usted nada, de modo que, si esos envíos deben formar parte del expediente del paciente, organice su exportación antes de que termine un acuerdo, en lugar de confiar en que el contrato se los devuelva después.
 
 ## Por qué el dominio importa más que el resto
 
-Si solo va a establecer una cosa, establezca esta, porque las demás resultan recuperables de maneras en que el dominio no lo es.
+Si solo va a establecer una cosa, establezca esta, porque las demás pueden recuperarse de maneras en que el dominio no puede.
 
-Un sitio puede reconstruirse, el alojamiento puede sustituirse en una tarde, y el contenido puede reescribirse —como, con frecuencia, debería reescribirse de todos modos—. Pero un dominio que controla otra persona es un dominio que puede ser trasladado, vendido, dejado caducar, o simplemente retenido mientras ocurre una negociación, y el negocio que está al otro extremo tiene muy poca capacidad de maniobra mientras eso sea cierto.
+Un sitio puede reconstruirse, el alojamiento puede sustituirse en una tarde y el contenido puede reescribirse, como con frecuencia debería hacerse de todos modos. En cambio, un dominio que controla otra persona puede trasladarse, dejarse caducar o simplemente retenerse mientras se negocia una factura final, y el consultorio tiene muy poco margen de presión mientras eso sea así.
 
-Las transferencias de dominios entre registradores se rigen por la Política de Transferencia de la ICANN, que es pública y que además contempla una vía de reclamación cuando una transferencia se rechaza indebidamente: una protección genuina, y también notoriamente lenta. Resulta mucho mejor posición ser el titular desde el principio que tener razón en una disputa al respecto.
+Las transferencias de dominios entre registradores se rigen por la [política de transferencias](https://www.icann.org/resources/pages/about-transfer-policy-2017-10-10-en) de ICANN, que es pública y que además ofrece una vía de queja cuando una transferencia se rechaza indebidamente, lo cual es una protección genuina y también notablemente lenta. Es una posición mucho mejor ser el titular desde el principio que tener la razón en una disputa al respecto.
 
-## Cómo averiguarlo, esta semana
+## Cómo averiguarlo, esta misma semana
 
-Empiece por el dominio, ya que es el elemento que más importa y el que puede comprobar sin la cooperación de nadie. Una consulta pública de WHOIS o el buscador de la ICANN le dirá qué registrador lo tiene y cuándo caduca. Los servicios de privacidad a menudo ocultan el nombre del titular, lo cual resulta normal y no constituye en sí una señal de alarma, pero aun así debería poder establecer en qué registrador vive el dominio; y si no puede acceder a una cuenta allí, actualmente no lo controla.
+Empiece por el dominio, ya que es lo que más importa y puede comprobarlo sin la cooperación de nadie. Una consulta pública de WHOIS o de ICANN le dirá qué registrador lo tiene y cuándo caduca. Los servicios de privacidad a menudo ocultan el nombre del titular, lo cual es normal y no constituye por sí mismo una señal de alarma, pero aun así debería poder establecer en qué registrador está el dominio, y si nadie en el consultorio puede iniciar sesión en una cuenta allí, el consultorio no lo controla en este momento.
 
-Después compruebe el Perfil de Negocio de Google, que tiene su propia propiedad independiente de todo lo demás. Google documenta un proceso para solicitar la propiedad a quien actualmente controle un perfil: se notifica al propietario actual por correo electrónico, quien "tiene 3 días para responder", y si no responde, según la propia documentación de Google, "tienes la opción de reclamar el perfil". Tres días constituyen una ventana breve, y resulta bastante más breve que la discusión que de otro modo estaría manteniendo.
+Después revise el Perfil de Negocio de Google del consultorio y el de cada profesional clínico que tenga uno. Google documenta un proceso para [solicitar la propiedad](https://support.google.com/business/answer/4566671?hl=es-419) a quien tenga actualmente un perfil: el propietario actual recibe un aviso por correo electrónico y dispone de tres días para responder, y si no lo hace, es posible que usted tenga la opción de reclamarlo, aunque Google advierte que esa opción no siempre está disponible.
 
-Finalmente, pregunte a su proveedor sin rodeos qué cuentas están a su nombre y cuáles al de usted. Uno bueno responderá de inmediato y es muy posible que se ofrezca a traspasarlas, y la calidad de esa respuesta merece conocerse en sí misma, resulte lo que resulte.
+Por último, pregúntele claramente a su agencia o proveedor qué cuentas están a su nombre y cuáles a nombre del consultorio, dónde se almacenan los envíos de los formularios y si un contrato de socio comercial los cubre. Uno bueno responderá de inmediato y bien puede ofrecerse a trasladar las cosas, y la calidad de esa respuesta vale la pena conocerla por sí misma, sea cual sea.
 
-## Cómo es un acuerdo razonable
+## Cómo es un arreglo razonable
 
-Nada de esto sostiene que deba usted administrarlo todo personalmente, dado que la mayoría de los propietarios de negocios ni quieren gestionar una cuenta de registrador ni tienen razón particular alguna para hacerlo.
+Nada de esto sostiene que un consultorio deba administrarlo todo por su cuenta, ya que pocos dueños de consultorio quieren gestionar una cuenta en un registrador y la mayoría tiene mejores usos para la tarde.
 
-El acuerdo que verdaderamente protege a un negocio no consiste en realizar uno mismo el trabajo técnico, sino en conservar la titularidad de las cuentas subyacentes. Registre el dominio a nombre del negocio, con una tarjeta que el negocio controle, y conceda acceso a su proveedor. Sea titular de la cuenta de alojamiento añadiéndolos a ellos como usuarios, y sea el propietario del Perfil de Negocio de Google nombrándolos administradores en él. Bajo ese acuerdo ellos siguen haciendo el trabajo mientras usted conserva las llaves, lo cual significa que cualquiera de las dos partes puede alejarse de la relación sin que la marcha se convierta en sí misma en un incidente.
+El arreglo que de verdad protege a un consultorio no consiste en hacer el trabajo técnico, sino en ser dueño de las cuentas de fondo. Registre el dominio a nombre del consultorio, con una tarjeta que el consultorio controle, y concédale acceso a su agencia. Sea dueño de la cuenta de alojamiento y agréguelos como usuarios, sea dueño de los Perfiles de Negocio de Google y nómbrelos administradores, y guarde en archivo el contrato con cada proveedor que maneje información de pacientes. Con ese arreglo ellos siguen haciendo el trabajo mientras usted conserva las llaves, lo cual significa que cualquiera de las dos partes puede retirarse sin que la salida misma se convierta en un incidente.
 
-Cualquier proveedor que se resista a ese acuerdo le está diciendo algo útil sobre cómo termina la relación. Resulta razonable pedirlo antes de firmar, resulta incómodo pedirlo después, y resulta genuinamente difícil pedirlo una vez que ya se han enemistado.
+Cualquier proveedor que se resista a ese arreglo le está comunicando algo útil sobre la manera en que termina la relación, porque se trata de una pregunta razonable antes de firmar, incómoda después, y verdaderamente difícil una vez que se han peleado. Establecer quién tiene cada cuenta es además una de las primeras cosas que revisa nuestra [Revisión integral del consultorio](/es/servicios/revision-del-consultorio/), porque un consultorio no puede planear con sensatez cambios a un sitio web que quizá no tenga libertad para cambiar.
 
-**Fuentes:** [Ayuda de Perfil de Negocio de Google, Cómo solicitar la propiedad de un Perfil de Negocio](https://support.google.com/business/answer/4566671?hl=es-419) · [ICANN, 5 cosas que todo registratario debe saber sobre la Política de Transferencia](https://www.icann.org/resources/pages/about-transfer-policy-2017-10-19-es)
+**Fuentes:** [Ayuda de Perfil de Negocio de Google, Cómo solicitar la propiedad de un Perfil de Negocio](https://support.google.com/business/answer/4566671?hl=es-419) · [Perfil de Negocio de Google, Lineamientos para representar su negocio](https://support.google.com/business/answer/3038177?hl=es-419) · [ICANN, Política de Transferencia para registratarios](https://www.icann.org/resources/pages/about-transfer-policy-2017-10-10-en) · [45 CFR 160.103, definición de socio comercial](https://www.law.cornell.edu/cfr/text/45/160.103) · [45 CFR 164.504(e), contratos con socios comerciales](https://www.law.cornell.edu/cfr/text/45/164.504)

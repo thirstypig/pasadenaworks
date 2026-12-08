@@ -1,9 +1,9 @@
 ---
-title: '¿Es real el "GEO" o es SEO con otro nombre?'
-description: 'Mayormente lo segundo, y a los proveedores que lo venden los contradice cada vez más la documentación de la empresa para cuyo producto dicen optimizar.'
+title: '¿Es real el "GEO" o es SEO con otro nombre? Una guía para dueños de consultorios'
+description: 'Google ya responde la pregunta por sí mismo: desde su lado, optimizar para la búsqueda con IA sigue siendo SEO. Lo que eso significa para la propuesta de "GEO" que tiene sobre su escritorio.'
 pubDate: 2027-05-03T00:00:00.000Z
 pillar: websites
-targetKeyword: es real la optimizacion para motores generativos
+targetKeyword: optimizacion para motores generativos para consultorios medicos
 author: Pasadena Works
 tags:
   - busqueda con ia
@@ -14,46 +14,46 @@ translationKey: is-geo-real
 slug: es-real-el-geo-o-es-seo-con-otro-nombre
 ---
 
-> **En resumen** — El desplazamiento de fondo es real, en el sentido de que los asistentes responden ahora preguntas que la gente solía responder haciendo clic en un resultado. La disciplina que se vende a su costa mayormente no lo es, porque la documentación del propio Google afirma que aparecer en sus funciones de IA no requiere trabajo adicional más allá de los fundamentos ordinarios de la búsqueda, y en concreto ningún archivo ni marcado nuevo. Donde la etiqueta describe medir de otra manera, resulta útil. Donde describe un servicio técnico aparte con su propia línea de factura, pida ver el requisito por escrito.
+> **En resumen** — El cambio de fondo detrás del acrónimo es real, porque los pacientes ahora le hacen a un asistente preguntas que antes respondían haciendo clic en un resultado de búsqueda. La disciplina aparte que se vende a su costa mayormente no lo es. La guía del propio Google afirma ahora que, desde su perspectiva, optimizar para la búsqueda con IA generativa "es optimizar para la experiencia de búsqueda y, por lo tanto, sigue siendo SEO", y enumera las tácticas populares de "GEO", desde los archivos de texto para IA hasta reescribir páginas para las máquinas, entre las cosas que los dueños de sitios pueden pasar por alto. Donde la etiqueta significa medir de otra manera, resulta útil. Donde significa un servicio técnico nuevo con su propia línea en la factura, pida ver el requisito por escrito.
 
-Cada pocos años el sector de los buscadores produce un acrónimo, y el acrónimo llega adherido a una propuesta. La pregunta útil nunca consiste en si el acrónimo está de moda; consiste en si el trabajo que nombra difiere del trabajo que usted ya venía pagando.
+Cada pocos años el sector de los buscadores produce un acrónimo, y el acrónimo llega adherido a una propuesta. El actual viene en dos grafías, GEO (optimización para motores generativos) y AEO (optimización para motores de respuesta), y la pregunta útil nunca es si un acrónimo está de moda, sino si el trabajo que nombra difiere del trabajo que usted ya venía pagando.
 
-## La parte que sí es nueva
+## Google ya respondió la pregunta directamente
 
-Resultaría equivocado descartar el asunto entero, porque algo cambió y cambió recientemente.
+Hasta hace poco, el dueño de un consultorio que sopesaba una propuesta de GEO tenía que deducir la postura de Google a partir de lo que su documentación omitía. Eso ya no es necesario, puesto que la guía que Google publica para los dueños de sitios aborda ahora los términos por su nombre.
 
-La gente formula cada vez más una pregunta y recibe una respuesta en lugar de una lista, lo cual significa que una proporción del tráfico que antes llegaba a su sitio se resuelve ahora antes de que nadie haga clic en nada. Eso tiene consecuencias sobre cómo se mide el éxito, sobre cuánto vale una "buena" posición, y sobre qué parte de su valor debe resultar visible en un pasaje breve extraído antes que tres párrafos más abajo.
+Afirma que "desde la perspectiva de la Búsqueda de Google, optimizar para la búsqueda con IA generativa es optimizar para la experiencia de búsqueda y, por lo tanto, sigue siendo SEO", y a continuación expone una lista de cosas que los dueños de sitios pueden pasar por alto. Usted no necesita "nuevos archivos legibles por máquina, archivos de texto para IA, marcado ni Markdown para aparecer en la Búsqueda de Google", y un archivo como `llms.txt` "no perjudicará ni ayudará a la visibilidad ni a las clasificaciones de su sitio en la Búsqueda de Google", porque la Búsqueda de Google ignora esos archivos. No hay "ningún requisito de dividir el contenido en piezas diminutas", ninguna necesidad de "escribir de una manera específica solo para la búsqueda con IA generativa" y ningún marcado especial de schema.org que añadir. La guía aparte de Google sobre los servicios de SEO de terceros incluye además las herramientas "que prometen mejoras para las experiencias de IA" entre aquellas que un dueño de sitio debería examinar con sentido crítico.
 
-Esos constituyen cambios reales y merecen atención. Adviértase, sin embargo, que los tres son cambios en la *medición y el énfasis* antes que en el trabajo técnico.
+Esa es una contradicción del argumento de que "el GEO requiere una nueva capa técnica" tan directa como cabe esperar que publique una plataforma. No abarca a todos los asistentes del mercado, por la sencilla razón de que Google solo documenta a Google, y los demás asistentes sí difieren en un aspecto práctico: cada uno usa su propio rastreador, que [la lista de verificación complementaria](/es/blog/como-aparecer-en-las-respuestas-de-los-asistentes-de-ia/) expone una empresa a la vez. Revisar esas configuraciones, sin embargo, lleva una tarde y no un contrato mensual.
 
-## La parte que se está sobrevendiendo
+## La parte que de verdad es nueva
 
-Aquí la afirmación del proveedor y la documentación de la plataforma entran en conflicto directo, lo cual constituye una posición rara y útil para un comprador.
+Aun así, sería un error descartar el tema por completo, porque algo sí cambió, y hace poco.
 
-Google declara con llaneza que "no hay requisitos adicionales para aparecer en la Visión general creada por IA ni en el Modo IA. Tampoco existen otras optimizaciones especiales necesarias", y va más lejos: "no es necesario que crees archivos nuevos legibles por máquinas, archivos de texto de IA ni marcas para que aparezcan en estas funciones", añadiendo que tampoco hay datos estructurados especiales de schema.org que agregar.
+Cada vez con más frecuencia, un paciente hace una pregunta y recibe una respuesta en lugar de una lista, lo cual significa que parte del tráfico que antes llegaba a su sitio ahora se resuelve antes de que nadie haga clic en nada. Como sostuvo una [entrada anterior sobre los Resúmenes de IA](/es/blog/que-cambiaron-los-resumenes-de-ia-para-su-consultorio/), el cambio recae sobre todo en la medición y en qué preguntas siguen enviando a alguien a su sitio. También afecta lo que vale una buena clasificación, y qué parte de los argumentos a favor de su consultorio tiene que sobrevivir al ser condensada en un pasaje breve que un asistente extrae de su página.
 
-Eso constituye una contradicción de la propuesta "el GEO exige una capa técnica nueva" tan directa como una plataforma probablemente llegue a publicar jamás. No cubre a todos los asistentes, dado que Google documenta a Google. Significa no obstante que una propuesta construida alrededor de archivos especiales para la visibilidad ante la IA resulta, como mínimo, indocumentada, y quien la propone debería poder decir de dónde procede el requisito.
+Esos son cambios reales, y merecen atención. Los tres, sin embargo, tienen que ver con la *medición y el énfasis* y no con el trabajo técnico, y esa es precisamente la parte que una propuesta de GEO tiende a cotizar como si fuera ingeniería nueva.
 
-## Cómo es la versión honesta del trabajo
+## Cómo se ve la versión honesta del trabajo
 
-Retirado el acrónimo, un encargo defendible en esta materia contiene un puñado de elementos, la mayoría de los cuales anteceden al acrónimo en quince años.
+Quite el acrónimo y un encargo defendible para un consultorio contiene un puñado de partidas, la mayoría de las cuales antecede al acrónimo en quince años.
 
-Contenido que responda una pregunta concreta de manera directa, cerca de la parte superior de la página, en un lenguaje que alguien emplearía efectivamente: esto ayuda de manera idéntica a un sistema de extracción y a una persona con prisa. Datos sobre el negocio declarados como texto antes que insinuados mediante el diseño. Información exacta y coherente dondequiera que el negocio aparezca, ya que unos datos contradictorios no le dan a ningún sistema base para la confianza. Y rastreabilidad, incluyendo una decisión deliberada sobre qué rastreadores de asistentes permite usted, antes que una accidental heredada de un `robots.txt` antiguo.
+**Páginas que responden la pregunta real de un paciente**, cerca del principio y con las palabras que usaría un paciente: si el consultorio acepta su plan, si está recibiendo pacientes nuevos y qué implica una primera visita. **Datos declarados como texto** y no insinuados por un gráfico de logotipos ni encerrados en el portal del paciente. **Datos coherentes en todos los lugares donde aparece el consultorio**, incluido el Perfil de Negocio del consultorio y de cada profesional clínico y el directorio de proveedores de cada aseguradora con la que tiene contrato, ya que una contradicción no le da a ningún sistema motivos para confiar. **Configuraciones de rastreadores elegidas deliberadamente** y no heredadas de un `robots.txt` antiguo.
 
-Y después una medición que reconozca el desplazamiento: menos clics para la misma visibilidad constituye ahora un resultado esperado antes que un fracaso, y un informe que lo trate como fracaso le empujará hacia las decisiones equivocadas.
+Una partida de la lista de Google merece especial atención por parte de los consultorios, y es su advertencia contra buscar "menciones" no auténticas por toda la web. Una propuesta que ofrece sembrar publicaciones en foros, recomendaciones plantadas o reseñas sobre el consultorio vende algo con lo que la propia guía de Google les dice a los dueños de sitios que no se molesten, y ninguna cantidad de visibilidad vale ese riesgo para el nombre de un profesional clínico.
 
-## Cómo evaluar una propuesta
+## Cómo evaluar una propuesta de GEO
 
-Formule las tres preguntas siguientes, y las respuestas separarán una propuesta seria de una reempaquetada considerablemente más rápido que cualquier comparación de presupuestos.
+Tres preguntas separan una propuesta seria de una reempaquetada con bastante más rapidez que cualquier cantidad de comparaciones de precios.
 
-Primera: ¿qué tareas concretas de esta propuesta no habrían figurado en una propuesta de SEO en 2019? Si la respuesta honesta es ninguna, el precio debería reflejarlo antes que reflejar la novedad. Segunda: ¿dónde documenta cada requisito la plataforma a la que se aplica? La respuesta aceptable consiste en una página de documentación antes que en un tono seguro. Tercera: ¿cómo se ve el éxito, y esa medida contempla las respuestas que se resuelven sin un clic?
+Primero, ¿qué tareas concretas de esta propuesta no habrían aparecido en una propuesta de SEO en 2019? Si la respuesta honesta es ninguna, el precio debería reflejar SEO ordinario y no novedad. Segundo, ¿dónde exactamente documenta cada requisito la plataforma a la que dice aplicarse?, teniendo presente que la respuesta aceptable es una página de documentación y no un tono seguro. Tercero, ¿cómo se medirán los resultados? Search Console de Google incluye ahora un informe de rendimiento de IA generativa que muestra clics, impresiones y porcentaje de clics para los Resúmenes de IA y el Modo IA, de modo que una agencia no tiene excusa para informar del éxito en términos que usted no pueda comprobar por su cuenta.
 
-Un proveedor que responda bien las tres merece escucharse, y muy posiblemente merece contratarse. Las respuestas resultan en sí mismas más informativas que el acrónimo.
+Un proveedor que responde bien a las tres merece ser escuchado, y muy posiblemente contratado, y las respuestas le dirán bastante más de lo que nunca le dijo el acrónimo.
 
-## El resumen que merece conservarse
+## El resumen que conviene llevarse
 
-Algo cambió, el cambio versa mayormente sobre medición y énfasis, y los fundamentos técnicos son aquellos que usted ya conocía.
+Algo sí cambió, el cambio tiene que ver sobre todo con la medición y el énfasis, y los fundamentos técnicos son los que usted ya conocía, que [la entrada sobre por qué los consultorios faltan en ChatGPT](/es/blog/por-que-chatgpt-no-encuentra-su-consultorio/) trata con más detalle.
 
-A quien venda una disciplina aparte debería pedírsele que señale la documentación, y el desenlace más probable de esa petición consiste en una descripción bastante más modesta y más exacta de en qué consiste realmente el trabajo. Ese constituye un desenlace enteramente favorable para un comprador, y obtenerlo no cuesta nada más allá de una única pregunta formulada en el momento adecuado.
+A cualquiera que venda el GEO como una disciplina aparte conviene pedirle que señale la documentación, y el resultado más probable de esa petición es una descripción más modesta y más exacta del trabajo. Ese es un buen desenlace para el dueño de un consultorio, y obtenerlo no cuesta más que una sola pregunta hecha antes de firmar el contrato.
 
-**Fuentes:** [Central de la Búsqueda de Google, Funciones potenciadas por IA y tu sitio web](https://developers.google.com/search/docs/appearance/ai-features?hl=es-419) · [Central de la Búsqueda de Google, Políticas de spam para la Búsqueda web de Google](https://developers.google.com/search/docs/essentials/spam-policies?hl=es-419)
+**Fuentes:** [Google Search Central, Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/appearance/ai-features?hl=en) · [Google Search Central, Google Search's guidance on using third-party SEO tools, services, and advice](https://developers.google.com/search/docs/fundamentals/third-party-seo?hl=en) · [Ayuda de Search Console, Generative AI performance report](https://support.google.com/webmasters/answer/16984139?hl=en)
