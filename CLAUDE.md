@@ -16,9 +16,11 @@ or introductions — until the attorney answers `todos/046` (e). The decisions, 
 approved copy and every source behind a checkable claim are in
 `docs/superpowers/specs/2026-09-14-practice-services-design.md` and its
 `-sources.md` twin. The ten city pages followed on 2026-09-15 — rebuilt on
-clinician-registry, hospital and Census figures, in all four languages. The 68
-blog posts still address small businesses; that is a deliberate follow-up
-(spec §9), not an oversight.
+clinician-registry, hospital and Census figures, in all four languages. The
+blog is being re-aimed at practices post by post, in date order, from the
+KEEP/ADAPT/REPLACE triage in `CONTENT-PLAN.md`; STATUS.md names the next post
+in the queue. Posts not yet reached (and four that went live first) still
+address small businesses.
 
 Four languages: English at the root, Spanish and both Chinese variants on
 prefixed paths. Organic search is the primary customer acquisition channel, so
@@ -761,6 +763,12 @@ fails on a typo, deliberately.
 `CONTENT-PLAN.md` has the 90-day article schedule with target keywords. One
 keyword per article — two articles competing for the same phrase split their own
 traffic.
+
+**A post written months ahead can quote a vendor's documentation that has
+since changed.** Found 2026-12-07: Google rewrote its AI-features page and
+added clicks to the Search Console generative-AI report, leaving six
+already-approved posts quoting wording that no longer exists. Re-open every
+Google, OpenAI or HHS page a post quotes in the month before it publishes.
 
 `CONTENT-STATUS.md` is the live picture: every English post, its publish date,
 which translations exist, and whether it is live, due in N days, published
