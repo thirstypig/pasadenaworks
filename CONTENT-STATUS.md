@@ -40,18 +40,18 @@ English-only (its translations missed the date) · ✏️ draft, will not publis
 | 2027-02-15 | What a physician's website actually needs | websites | ✅ | ✅ | ✅ | ⏳ 70 days |
 | 2027-02-22 | Local SEO for medical practices | websites | ✅ | ✅ | ✅ | ⏳ 77 days |
 | 2027-03-01 | What AI is genuinely good at in a practice's office, and what it isn't | digitize | ✅ | ✅ | ✅ | ⏳ 84 days |
-| 2027-03-08 | Who actually owns your website? | consulting | ✅ | ✅ | ✅ | ⏳ 91 days |
-| 2027-03-15 | What to do when your web developer stops answering | consulting | ✅ | ✅ | ✅ | ⏳ 98 days |
-| 2027-03-22 | How to show up in ChatGPT, Claude, Gemini and Perplexity answers | websites | ✅ | ✅ | ✅ | ⏳ 105 days |
+| 2027-03-08 | Who actually owns your practice's website? | consulting | ✅ | ✅ | ✅ | ⏳ 91 days |
+| 2027-03-15 | What to do when your practice's web developer stops answering | consulting | ✅ | ✅ | ✅ | ⏳ 98 days |
+| 2027-03-22 | How to get your practice into ChatGPT, Claude, Gemini and Perplexity answers | websites | ✅ | ✅ | ✅ | ⏳ 105 days |
 | 2027-03-29 | HIPAA and your website: the parts that trip people up | digitize | ✅ | ✅ | ✅ | ⏳ 112 days |
 | 2027-04-05 | Choosing an EHR: what actually matters for a small practice | digitize | ✅ | ✅ | ✅ | ⏳ 119 days |
-| 2027-04-12 | Using AI to answer customer enquiries without sounding like a robot | consulting | ✅ | ✅ | ✅ | ⏳ 126 days |
-| 2027-04-19 | How to get your domain name back | websites | ✅ | ✅ | ✅ | ⏳ 133 days |
-| 2027-04-26 | What should SEO actually cost? | consulting | ✅ | ✅ | ✅ | ⏳ 140 days |
-| 2027-05-03 | Is "GEO" real, or SEO with a new name? | websites | ✅ | ✅ | ✅ | ⏳ 147 days |
+| 2027-04-12 | Using AI to answer patient messages without sounding like a robot | digitize | ✅ | ✅ | ✅ | ⏳ 126 days |
+| 2027-04-19 | How to get your practice's domain name back | consulting | ✅ | ✅ | ✅ | ⏳ 133 days |
+| 2027-04-26 | What should SEO cost a dental or medical practice? | consulting | ✅ | ✅ | ✅ | ⏳ 140 days |
+| 2027-05-03 | Is "GEO" real, or SEO with a new name? A guide for practice owners | websites | ✅ | ✅ | ✅ | ⏳ 147 days |
 | 2027-05-10 | Switching EHR without losing your schedule | digitize | ✅ | ✅ | ✅ | ⏳ 154 days |
 | 2027-05-17 | Are Google Ads worth it for an optometrist? | websites | ✅ | ✅ | ✅ | ⏳ 161 days |
-| 2027-05-24 | Can AI write your Google Business Profile posts? | websites | ✅ | ✅ | ✅ | ⏳ 168 days |
+| 2027-05-24 | Can AI write your practice's Google Business Profile posts? | websites | ✅ | ✅ | ✅ | ⏳ 168 days |
 | 2027-05-31 | How to tell whether you're being overcharged for a website | consulting | ✅ | ✅ | ✅ | ⏳ 175 days |
 | 2027-06-07 | Website accessibility lawsuits in California: what's actually real | websites | ✅ | ✅ | ✅ | ⏳ 182 days |
 | 2027-06-14 | Making your site accessible without rebuilding it | websites | ✅ | ✅ | ✅ | ⏳ 189 days |
@@ -75,7 +75,7 @@ English-only (its translations missed the date) · ✏️ draft, will not publis
 | 2027-10-18 | Businesses that lost their own domain name, and how | websites | ✅ | ✅ | ✅ | ⏳ 315 days |
 | 2027-10-25 | What happens to your site when your developer's company dissolves | consulting | ✅ | ✅ | ✅ | ⏳ 322 days |
 | 2027-11-01 | Disputed handovers: who owned the website, according to the record | consulting | ✅ | ✅ | ✅ | ⏳ 329 days |
-| 2027-11-08 | Small Business Saturday: worth the effort? | websites | ✅ | ✅ | ✅ | ⏳ 336 days |
+| 2027-11-08 | The fax machine in your office: what to replace, and what has to stay | digitize | ✅ | ✅ | ✅ | ⏳ 336 days |
 | 2027-11-15 | Holiday hours on your Google Business Profile | websites | ✅ | ✅ | ✅ | ⏳ 343 days |
 | 2027-11-22 | What published research says about how people actually use AI search | websites | ✅ | ✅ | ✅ | ⏳ 350 days |
 | 2027-11-29 | When an assistant gets your business details wrong | websites | ✅ | ✅ | ✅ | ⏳ 357 days |

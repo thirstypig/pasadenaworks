@@ -1,65 +1,81 @@
 ---
-title: Qué hacer cuando su desarrollador web deja de responder
-description: 'Un orden de operaciones práctico para recuperar un sitio, un dominio y una ficha de Google cuando la persona que los construyó se ha quedado en silencio.'
+title: 'Qué hacer cuando el desarrollador web de su consultorio deja de responder'
+description: 'Un orden de operaciones práctico para un consultorio médico, dental o de la vista cuyo sitio web, dominio y ficha de Google están en manos de alguien que se ha quedado en silencio, empezando por lo que los pacientes ven fallar.'
 pubDate: 2027-03-15T00:00:00.000Z
 pillar: consulting
-targetKeyword: mi desarrollador web no responde
+targetKeyword: el desarrollador web de mi consultorio no responde
 author: Pasadena Works
 tags:
   - propiedad
-  - sitios web
+  - administración del consultorio
 draft: false
 locale: es
 translationKey: developer-stops-answering
 slug: cuando-su-desarrollador-web-deja-de-responder
 ---
 
-> **En resumen** — Trabaje hacia fuera desde lo que controla, en lugar de hacia dentro desde lo que ha perdido. Establezca qué registrador tiene el dominio y si puede acceder a él, dado que ese es el único elemento genuinamente irremplazable. Solicite la propiedad de su Perfil de Negocio de Google, donde el propietario actual dispone de tres días para responder antes de que usted pueda reclamarlo. No dé por supuesta la mala fe hasta que resulte evidente, porque la mayoría de estas situaciones son alguien desbordado y no alguien hostil.
+> **En resumen** — Trabaje hacia fuera, desde lo que los pacientes notarán primero y desde lo que usted controla, en lugar de hacia dentro desde lo que ha perdido. Compruebe que el enlace para reservar, los formularios, el horario y el número de teléfono siguen funcionando, porque esas piezas fallan en silencio y le cuestan pacientes antes que cualquier otra cosa. Establezca qué registrador tiene el dominio y si usted puede iniciar sesión, dado que ese es el único elemento genuinamente irremplazable. Solicite la propiedad de su Perfil de Negocio de Google, donde el propietario actual dispone de tres días para responder antes de que usted quizá pueda reclamarlo. No dé por supuesta la mala fe hasta que resulte evidente, porque la mayoría de estas situaciones involucran a alguien desbordado y no a alguien hostil.
 
-Suele empezar a una escala considerablemente menor que una crisis: un correo electrónico queda sin respuesta durante una semana y luego durante quince días, un número suena sin que nadie lo coja, y el sitio entretanto sigue en pie y sigue funcionando, de modo que no hay exactamente una emergencia y resulta fácil dejarlo todo para el mes siguiente.
+Suele empezar a una escala considerablemente menor que una crisis: un correo a la agencia queda sin respuesta durante una semana y luego durante dos, un número suena sin que nadie conteste, y el sitio entretanto sigue en pie y aparentemente funciona, de modo que no hay exactamente una emergencia y resulta fácil dejarlo todo para el mes siguiente.
 
-Déjelo el tiempo suficiente, sin embargo, y se convertirá en una emergencia según el calendario de otra persona —una fecha de renovación, una tarjeta caducada, una factura de alojamiento que nadie está vigilando—, razón por la cual el momento útil para actuar es precisamente mientras nada parece ir evidentemente mal.
+Si se deja pasar el tiempo suficiente, sin embargo, se convierte en una emergencia según el calendario de otra persona —una fecha de renovación, una tarjeta vencida, una factura de alojamiento que nadie vigila—, razón por la cual el momento útil para actuar es precisamente mientras nada parece andar mal de manera evidente.
 
-## Primero, distinga las situaciones que se parecen entre sí
+## Primero, compruebe lo que los pacientes realmente ven
 
-Tres cosas bastante distintas producen el mismo silencio, y requieren respuestas diferentes.
+Un sitio web que "sigue en pie" puede estar fallando de maneras que nadie en la recepción notaría, porque las partes que se rompen primero son las que usan los pacientes y no las que mira el personal.
 
-Puede que alguien esté sencillamente **desbordado**, que es con diferencia la explicación más común, porque los proveedores pequeños enferman, aceptan demasiado trabajo, o cierran discretamente sin decírselo a nadie, y el trabajo simplemente se detiene. Puede que alguien **haya dejado el negocio**: una operación de una sola persona que cerró, una agencia que fue adquirida, un empleado que se marchó y cuyas cuentas nadie heredó. O puede que alguien **esté reteniendo sus activos deliberadamente**, normalmente por una factura impagada real o imaginada.
+Dedique veinte minutos a recorrerlo como lo haría un paciente nuevo. Haga clic en el botón de reserva en línea y confirme que todavía abre su sistema de citas, y no un error o una cuenta que ha caducado. Envíe el formulario de solicitud de cita o de admisión con datos de prueba y confirme que el envío llega de verdad a algún lugar donde una persona lo lee, porque un formulario cuyo correo de destino pertenecía al desarrollador que se fue seguirá aceptando envíos y entregándolos a nadie. Compare el horario y el número de teléfono del sitio y de su ficha de Google con la realidad, ya que un horario de días festivos o una línea telefónica nueva que nunca se actualizó envía a los pacientes a una puerta cerrada o a un número desconectado.
 
-La tercera posibilidad resulta genuinamente rara y es sin embargo la que casi todo el mundo supone primero, lo cual importa porque suponerla pronto tiende a producir un mensaje de apertura agresivo, que es precisamente lo que convierte una situación recuperable en una disputa. Envíe un correo electrónico llano, fechado y desprovisto de emoción, indicando qué necesita y para cuándo, y conserve una copia. Si esto llega alguna vez a formalizarse, ese mensaje será el comienzo de su expediente.
+Lo que encuentre aquí determina qué se atiende primero. Un enlace de reserva roto o un formulario que no llega a ninguna parte le está costando pacientes esta misma semana, y a menudo se puede arreglar sin el desarrollador, puesto que el proveedor de citas o de formularios suele tener su propia cuenta, que quizá ya esté a nombre del consultorio, y su equipo de soporte puede decirle adónde van los envíos.
 
-## Establezca la posición del dominio
+## Después, distinga las situaciones que se parecen
 
-El dominio es el único elemento de la lista que no puede sencillamente reconstruirse, de modo que va primero al margen de qué aspecto tenga el resto.
+Tres situaciones muy distintas producen el mismo silencio, y cada una requiere una respuesta diferente.
 
-Una consulta pública de WHOIS o el buscador de la ICANN le dirá en qué registrador vive y cuándo caduca. Esa fecha de caducidad es lo que conviene anotar, porque convierte una preocupación difusa en un plazo. Si puede acceder a una cuenta en ese registrador, se encuentra en una posición considerablemente más fuerte de lo que temía, y el siguiente paso sensato consiste en asegurarse de que la tarjeta registrada sea suya y esté vigente.
+Puede que alguien esté sencillamente **desbordado**, que es con mucho la explicación más común, porque los proveedores pequeños se enferman, aceptan demasiado trabajo o cierran discretamente sin avisar a nadie, y el trabajo simplemente se detiene. Puede que alguien haya **dejado el negocio**, ya sea una operación de una sola persona que cerró, una agencia que fue adquirida o un empleado que se marchó y cuyas cuentas nadie heredó. O puede que alguien esté **reteniendo sus activos deliberadamente**, por lo general a causa de una factura impagada real o imaginaria.
 
-Si no puede acceder, la siguiente llamada es al registrador y no a su desarrollador. Los registradores tienen procesos para exactamente esto, y las transferencias entre registradores se rigen por la Política de Transferencia publicada por la ICANN, que además contempla una vía de reclamación cuando una transferencia se rechaza indebidamente. Espere que esto resulte lento y documental en lugar de rápido, lo cual constituye otro argumento para empezar antes de la fecha de renovación y no después.
+La tercera posibilidad es genuinamente rara y, sin embargo, es la que casi todo el mundo supone primero, lo cual importa porque suponerla de entrada tiende a producir un primer mensaje agresivo, que es precisamente lo que convierte una situación recuperable en una disputa. Envíe un correo sencillo, fechado y sin carga emocional que indique qué necesita y para cuándo, y guarde una copia, porque si esto llega alguna vez a formalizarse, ese mensaje será el comienzo de su expediente.
 
-## Recupere la ficha de Google, que es más rápido de lo que la gente espera
+## Establezca la situación del dominio
 
-Para un negocio con ubicación física, el Perfil de Negocio de Google resulta con frecuencia más valioso comercialmente que el sitio web, y tiene el proceso de recuperación más manejable de todo lo que hay en esta lista.
+El dominio es el único elemento de la lista que no puede simplemente reconstruirse, y en un consultorio suele llevar también el correo electrónico, así que va primero sin importar cómo se vea el resto.
 
-Google documenta una vía para solicitar la propiedad a quien actualmente controle un perfil. Se notifica al propietario actual por correo electrónico y, en palabras de la propia documentación de Google, "tiene 3 días para responder"; y "si no recibes una respuesta después de 3 días, tienes la opción de reclamar el perfil". Tres días constituyen una ventana genuinamente breve comparada con todo lo demás aquí, y empezar no cuesta nada.
+Una consulta pública de WHOIS o de ICANN le dirá en qué registrador está y cuándo caduca, y esa fecha de caducidad es precisamente lo que conviene anotar, porque convierte una preocupación difusa en un plazo concreto. Si alguien en el consultorio puede iniciar sesión en una cuenta de ese registrador, usted se encuentra en una posición considerablemente más sólida de lo que temía, y el siguiente paso sensato es asegurarse de que la tarjeta registrada para el cobro sea la del consultorio y esté vigente.
 
-Haga esto pronto en lugar de dejarlo para el final, porque un perfil que siga apuntando a la dirección y al número de teléfono correctos mantiene el negocio en marcha mientras se resuelven los elementos más lentos.
+Si no puede iniciar sesión, la siguiente llamada es al propio registrador y no a su desarrollador. Los registradores tienen procesos precisamente para esto, y las transferencias entre registradores se rigen por la [política de transferencias](https://www.icann.org/resources/pages/about-transfer-policy-2017-10-10-en) publicada por ICANN, que además ofrece una vía de queja cuando una transferencia se rechaza indebidamente. Espere que sea un proceso lento y documental antes que rápido, lo cual constituye otro argumento para empezar mucho antes de la fecha de renovación.
 
-## Preserve lo que existe antes de que nada cambie
+## Recupere la ficha de Google, que es más rápido de lo que se cree
 
-Mientras el sitio siga disponible, haga copias exhaustivas de todo lo que hay en él: guarde las páginas tal como se muestran, descargue las fotografías, copie el texto a un documento, y exporte cualquier cosa que el sitio recoja —consultas, suscriptores, reservas—.
+Para un consultorio, el Perfil de Negocio de Google con frecuencia vale más que el sitio web, ya que es donde muchos pacientes encuentran el número de teléfono, el horario y las reseñas, y tiene el proceso de recuperación más manejable de todo lo que figura en esta lista.
 
-Esto parece excesivo justo hasta el momento en que el alojamiento caduca sin aviso, punto en el cual un sitio puede sencillamente dejar de existir. Recrear una página a partir de material que usted guardó deliberadamente es un trabajo comparativamente pequeño, mientras que recrearla de memoria, o a partir de lo que un buscador tenga casualmente en caché, constituye una empresa considerablemente mayor.
+Google documenta una vía para [solicitar la propiedad](https://support.google.com/business/answer/4566671?hl=es-419) a quien tenga actualmente un perfil. El propietario actual recibe un aviso por correo electrónico y dispone de tres días para responder, y si no responde, es posible que usted tenga la opción de reclamar el perfil, aunque Google advierte que esa opción no siempre está disponible. Tres días constituyen un plazo genuinamente corto comparado con todo lo demás, y empezar no cuesta nada; si algunos médicos del consultorio tienen perfiles propios, compruebe también quién es el propietario de cada uno.
 
-## Después decida si está reconstruyendo o recuperando
+Hágalo pronto en lugar de dejarlo para el final, porque un perfil que sigue mostrando la dirección, el horario y el número de teléfono correctos mantiene la llegada de pacientes mientras se resuelven los elementos más lentos.
 
-Una vez asegurado el dominio y siendo suya la ficha, la presión baja lo suficiente como para tomar una decisión de verdad, y merece la pena tomarla deliberadamente.
+## Conserve lo que existe antes de que algo cambie
 
-Recuperar el sitio existente tiene sentido cuando funciona y el único problema real era la persona que lo mantenía. Reconstruir tiene sentido más a menudo de lo que la gente espera, particularmente cuando el sitio tiene varios años, cuando nadie puede editarlo sin la persona ausente, o cuando usted no estaba contento con él de todos modos y la inercia era la única razón por la que sobrevivía. Un sitio que no puede cambiar constituye un pasivo al margen de qué aspecto tenga, y la versión de esta situación de la que la gente se arrepiente es aquella en la que pasaron meses recuperando algo que no querían.
+Mientras el sitio siga disponible, haga copias de todo lo que contiene: guarde las páginas tal como se muestran, descargue las fotografías de la oficina y del personal, copie los textos en un documento y exporte todo lo que el sitio recopile, como las solicitudes de cita y los formularios de admisión.
 
-## Lo que evita el siguiente episodio
+Esto parece excesivo justo hasta que el alojamiento caduca sin aviso, momento en el que un sitio puede simplemente dejar de existir. Recrear una página a partir de material que usted guardó deliberadamente es un trabajo comparativamente pequeño, mientras que recrearla de memoria, o a partir de lo que un buscador haya guardado en caché, es una tarea considerablemente mayor. Trate cualquier envío exportado que contenga datos de pacientes exactamente como trataría cualquier otro expediente de paciente, en lugar de dejarlo en la carpeta de descargas de alguien.
 
-Una vez resuelto esto, ponga las cuentas a nombre del propio negocio: el dominio registrado a su nombre, el alojamiento cargado a su tarjeta, el perfil de Google de su propiedad, y quienquiera que realice el trabajo añadido como usuario o administrador en cada una de ellas.
+## Las cuentas que el consultorio debería tener a su nombre
 
-Ese acuerdo no impedirá que un proveedor desaparezca, porque ningún acuerdo a su alcance puede lograr eso. Reduce su desaparición de crisis a inconveniente, que es lo máximo que cualquier acuerdo puede ofrecer, y está disponible por el coste de una tarde mientras todo el mundo sigue en buenos términos.
+Una vez que pase la presión inmediata, haga una lista de cada cuenta de la que depende el sitio web y anote quién tiene cada una. Para la mayoría de los consultorios esa lista es corta:
 
-**Fuentes:** [Ayuda de Perfil de Negocio de Google, Cómo solicitar la propiedad de un Perfil de Negocio](https://support.google.com/business/answer/4566671?hl=es-419) · [ICANN, 5 cosas que todo registratario debe saber sobre la Política de Transferencia](https://www.icann.org/resources/pages/about-transfer-policy-2017-10-19-es)
+- **el registro del dominio**, en el registrador, con una tarjeta que el consultorio controle
+- **el correo electrónico** que funciona con ese dominio, ya que el personal y los pacientes dependen de él
+- **la cuenta de alojamiento**, o la suscripción al creador de sitios web si no hay un alojamiento aparte
+- **el Perfil de Negocio de Google** del consultorio, y el de cualquier profesional clínico que tenga uno propio
+- **las cuentas de citas en línea y de formularios**, junto con el contrato de socio comercial (BAA) de cualquier proveedor que reciba información de pacientes
+
+Quien haga el trabajo puede agregarse como usuario o administrador en cada una de ellas. Una entrada complementaria sobre [quién es el dueño real de su sitio web](/es/blog/quien-es-el-dueno-real-de-su-sitio-web/) explica qué es cada una de estas piezas y por qué importa el arreglo, si quiere la versión larga.
+
+## Luego decida si va a reconstruir o a recuperar
+
+Con el dominio asegurado y la ficha en sus manos, la presión baja lo suficiente como para tomar una decisión de verdad, y vale la pena tomarla de forma deliberada.
+
+Recuperar el sitio existente tiene sentido cuando funciona y el único problema real era la persona que lo mantenía. Reconstruir tiene sentido más a menudo de lo que la gente espera, sobre todo cuando el sitio tiene varios años, cuando nadie puede editarlo sin la persona ausente, o cuando de todos modos usted no estaba contento con él y la inercia era la única razón por la que sobrevivía. Un sitio que usted no puede cambiar es un pasivo sin importar cómo se vea, especialmente cuando cambian su horario, los planes que acepta o sus profesionales clínicos, y la versión de esta situación que los consultorios lamentan es aquella en la que pasaron meses recuperando algo que no querían.
+
+Nada de esto impedirá que un desarrollador desaparezca, porque ningún arreglo a su alcance puede lograrlo, pero sí reduce la desaparición de una crisis a una molestia, que es lo máximo que cualquier arreglo puede ofrecer, y está disponible por el costo de una tarde mientras todos sigan en buenos términos.
+
+**Fuentes:** [Ayuda de Perfil de Negocio de Google, Cómo solicitar la propiedad de un Perfil de Negocio](https://support.google.com/business/answer/4566671?hl=es-419) · [ICANN, Política de Transferencia para registratarios](https://www.icann.org/resources/pages/about-transfer-policy-2017-10-10-en)

@@ -1,9 +1,9 @@
 ---
-title: '¿Cuánto debería costar realmente el SEO?'
-description: 'No existe una cifra correcta, y sí existen tres pruebas estructurales que le dicen si el número que le cotizaron está atado a algo.'
+title: '¿Cuánto debería costar el SEO para un consultorio dental o médico?'
+description: 'No existe una cifra mensual correcta, y el contrato de doce meses no es la única forma que puede tomar el trabajo. Cuatro pruebas le dicen si el número que le cotizaron está atado a algo.'
 pubDate: 2027-04-26T00:00:00.000Z
 pillar: consulting
-targetKeyword: cuanto cuesta el seo para un negocio pequeno
+targetKeyword: cuanto cuesta el seo para un consultorio dental
 author: Pasadena Works
 tags:
   - precios
@@ -14,54 +14,60 @@ translationKey: what-seo-should-cost
 slug: cuanto-deberia-costar-realmente-el-seo
 ---
 
-> **En resumen** — Nadie puede cotizar una cifra mensual defendible sin conocer su mercado, su competencia y su punto de partida, de modo que una propuesta que llega con un precio y sin diagnóstico vende un paquete antes que un servicio. Lo que sí puede evaluar es la estructura: si el trabajo descrito figura como necesario en la documentación de la plataforma, si conservaría los resultados en caso de marcharse, y si la propuesta declara qué no va a hacer. Un negocio local pequeño que parte de cero suele necesitar unos meses de trabajo concentrado antes que un contrato mensual indefinido.
+> **En resumen** — Nadie puede cotizar una cifra mensual defendible sin conocer su mercado, su competencia y el estado en que se encuentran sus fichas, de modo que una propuesta que llega con un precio y sin diagnóstico vende un paquete antes que un servicio. Lo que usted sí puede evaluar es la estructura. Pregunte si cada partida figura como necesaria en la documentación de la plataforma a la que dice servir, si el consultorio conserva el sitio web, el dominio y la ficha de Google en caso de marcharse, si el contrato le permite siquiera marcharse, y si la propuesta declara lo que no va a hacer. Un consultorio independiente que parte de una situación descuidada suele necesitar unos meses de reparación concentrada antes que un contrato mensual indefinido.
 
-Preguntar cuánto debería costar el SEO produce la misma respuesta insatisfactoria que preguntar cuánto debería costar un coche, y por el mismo motivo. La versión útil de la pregunta resulta más estrecha: cuánto debería costar *este* trabajo, dado lo que mi negocio necesita efectivamente, y cómo sabría yo si estoy pagando de más.
+Un paciente nuevo vale mucho para un consultorio dental o médico a lo largo de los años que se queda, y por eso existe toda una categoría de agencias que vende marketing a consultorios y a nadie más. La pregunta que llega con cada una de sus propuestas es cuánto debería costar el SEO, y la respuesta honesta es la misma que usted le daría a un paciente que pregunta cuánto cuesta un tratamiento antes de que usted lo haya examinado. La pregunta útil es más estrecha: cuánto debería costar *este* trabajo, dado lo que su consultorio necesita de verdad, y cómo sabría usted si está pagando de más.
 
-## Por qué la respuesta honesta empieza por un diagnóstico
+## Por qué un precio honesto empieza con un diagnóstico
 
 Una propuesta que abre con una cifra mensual se ha saltado el paso que determina si esa cifra significa algo.
 
-Dos negocios del mismo sector, separados por un kilómetro, pueden necesitar trabajos enteramente distintos, y uno tiene un Perfil de Negocio de Google completo, cuarenta reseñas y un sitio que carga rápido, y necesita contenido y unos cuantos enlaces. El otro arrastra una ficha duplicada que nadie reclamó, un sitio construido en 2016 que nadie puede editar, y una dirección equivocada en seis directorios, y necesita varias semanas de reparación poco vistosa antes de que cualquier otra cosa merezca la pena.
+Piense en dos consultorios de medicina familiar a una milla de distancia. Uno tiene un Perfil de Negocio de Google completo para el consultorio y para cada médico, un flujo constante de reseñas y un sitio que carga rápido, así que necesita unas cuantas páginas bien escritas y poco más. El otro tiene una ficha duplicada de un médico que se jubiló, directorios de aseguradoras que todavía muestran su antiguo número de suite y un sitio construido hace años en una plataforma a la que nadie en la oficina sabe entrar, así que necesita varias semanas de reparación poco vistosa antes de que cualquier otro trabajo valga lo que cuesta.
 
-Cualquier proveedor que cotice a ambos negocios el mismo número está poniendo precio a un paquete antes que al trabajo. Eso no resulta automáticamente deshonesto —los paquetes son la manera en que una agencia pequeña se mantiene solvente— y conviene que usted sepa que eso es lo que compra, porque un paquete tarifado para el segundo negocio constituye mal valor para el primero.
+Una agencia que les cotiza el mismo número a ambos consultorios está poniendo precio a un paquete y no al trabajo. Eso no es deshonesto de por sí, ya que los paquetes son la manera en que una agencia pequeña se mantiene solvente, pero usted debería saber que lo que compra es un paquete, porque uno calculado para el segundo consultorio resulta de poco valor para el primero.
 
-## Prueba uno: ¿figura el trabajo como necesario?
+## Prueba uno: ¿el trabajo figura como necesario?
 
-Esta constituye la prueba más afilada disponible, y cuesta una pregunta por partida.
+Esta es la prueba más afilada de la que se dispone, y cuesta una pregunta por partida.
 
-Cuando una propuesta enumere algo como obligatorio, pregunte dónde afirma esa obligatoriedad la plataforma que opera aquello. La documentación de Google sobre sus funciones de IA constituye un ejemplo útil, puesto que declara que "no hay requisitos adicionales para aparecer en la Visión general creada por IA ni en el Modo IA. Tampoco existen otras optimizaciones especiales necesarias", y que "no es necesario que crees archivos nuevos legibles por máquinas, archivos de texto de IA ni marcas para que aparezcan en estas funciones".
+Cuando una propuesta presenta algo como obligatorio, pregunte dónde dice la plataforma en cuestión que lo es. Google publica varios puntos de referencia útiles. Su guía sobre la contratación de un SEO afirma que "nadie puede garantizar el puesto n.º 1 en Google", mientras que sus páginas de ayuda para los Perfiles de Negocio afirman que "no hay forma de solicitar ni de pagar por una mejor clasificación local en Google", y nada en ninguna de las dos páginas deja espacio para una agencia que asegura tener un atajo. Su documentación sobre las funciones de IA añade que usted no necesita "nuevos archivos legibles por máquina, archivos de texto para IA, marcado ni Markdown" para aparecer en la Búsqueda de Google, incluidas sus respuestas con IA.
 
-Una partida que venda archivos específicos para IA como necesarios queda por tanto contradicha por la posición publicada del propio proveedor de la plataforma. Aplique la misma prueba a los datos estructurados, a las "auditorías técnicas de SEO" que producen un informe y ningún cambio, y a cualquier cosa descrita como requisito antes que como criterio.
+Por lo tanto, una partida que vende como necesario un archivo específico para IA queda contradicha por la documentación de la misma empresa para la que dice optimizar. Aplique la misma pregunta a las "auditorías técnicas" que producen un informe y ningún cambio, y a todo lo que se describa como un requisito y no como un criterio.
 
-## Prueba dos: ¿lo conserva si se marcha?
+## Prueba dos: ¿el consultorio lo conserva si se marcha?
 
-El trabajo se divide entre cosas que se quedan con usted y cosas que cesan en el momento en que usted deja de pagar, y esa proporción importa más que el precio.
+El trabajo de marketing se divide entre lo que se queda con el consultorio y lo que desaparece en el momento en que usted deja de pagar, y esa proporción importa más que el precio.
 
-Contenido en su propio sitio, un Perfil de Negocio corregido, fichas de directorio arregladas, una velocidad de carga mejorada y un sitio que alguien pueda editar constituyen activos que usted conserva. Los informes mensuales, la "optimización continua" sin entregable nombrado, y los enlaces alquilados no lo son. Una propuesta cargada hacia el primer tipo puede resultar cara y seguir siendo buen valor; una cargada hacia el segundo constituye una suscripción a un servicio que no deja nada detrás.
+Un Perfil de Negocio corregido, fichas corregidas en aseguradoras y directorios, páginas escritas para las preguntas que hacen sus pacientes y un sitio web que su propio personal puede editar son activos que el consultorio conserva. Los informes mensuales, la "optimización continua" sin un entregable con nombre y los enlaces alquilados a una red no lo son. Una propuesta inclinada hacia lo primero puede ser cara y aun así ser una buena inversión, mientras que una inclinada hacia lo segundo es una suscripción que no deja nada atrás.
 
-Pregunte directamente: si paráramos dentro de seis meses, ¿qué seguiríamos teniendo? Un proveedor que responda bien esto describe un encargo real.
+La propiedad merece su propia cláusula en el contrato. Si una agencia construye el sitio web en su propia plataforma, registra el dominio a su propio nombre o tiene el único acceso de propietario a la ficha de Google, cualquiera de esas cosas puede irse con la agencia cuando el consultorio se vaya. Antes de firmar, confirme por escrito que el consultorio será dueño del dominio, del sitio web y su contenido, del Perfil de Negocio y de las cuentas de Google Search Console y de analítica. El propio consejo de Google sobre la contratación de un SEO es conceder al principio acceso de lectura a Search Console y no acceso de escritura, lo cual es una manera razonable de empezar cualquier relación que todavía no ha puesto a prueba.
 
-## Prueba tres: ¿dice qué no va a hacer?
+## Prueba tres: ¿el consultorio puede marcharse?
 
-Una propuesta que promete todo no ha pensado en su negocio, y la ausencia de cualquier límite declarado constituye en sí misma información.
+Si una propuesta pide un compromiso de doce meses, pregunte por qué el trabajo necesita doce meses, y qué habrá entregado la agencia para el tercer mes si usted decidiera detenerse.
 
-Las propuestas serias contienen frases como "no vamos a competir por el término de todo el condado, porque un negocio de una sola sede no lo ganará", o "esto no se moverá durante tres meses". Esas frases le cuestan la venta al proveedor algunas veces, que es exactamente por lo que merece la pena escucharlas.
+Puede haber buenas respuestas. Cierto trabajo tarda en dar resultados, y una agencia que ha concentrado su esfuerzo al principio puede querer, con razón, alguna seguridad de que se le pagará por él. Sin embargo, un plazo largo con renovación automática, un aviso de cancelación medido en meses o una penalización por salida anticipada protegen a la agencia y no al consultorio, y vale la pena preguntarse si esas condiciones sobrevivirían en un contrato en el que la agencia tuviera que ganarse cada mes. Lea la cláusula de terminación antes de leer los entregables, y pida un primer plazo más corto con la opción de renovar.
 
-Tenga particular cuidado con cualquier garantía de una posición concreta en el ranking, y nadie controla un ranking, y una garantía o bien resulta vacía en la letra pequeña o bien va adherida a un término tan oscuro que posicionar primero para él no vale nada.
+## Prueba cuatro: ¿dice lo que no va a hacer?
 
-## Qué necesita habitualmente un negocio local pequeño
+Una propuesta que lo promete todo no ha pensado en su consultorio, y la ausencia de cualquier límite declarado es información en sí misma.
 
-Para la mayoría de los negocios de una sola sede del San Gabriel Valley, la forma honesta consiste en un bloque concentrado de trabajo seguido de algo bastante menor.
+Las propuestas serias contienen oraciones como "un consultorio de una sola sede no superará al sistema hospitalario en el término de alcance de todo el condado, así que no lo intentaremos" o "nada se moverá durante los tres primeros meses", y una agencia que las escribe a veces pierde la venta, que es exactamente por lo que vale la pena oírlas. En cambio, una garantía de un puesto concreto en la clasificación queda contradicha por la declaración de Google citada arriba, y en la práctica o carece de sentido en la letra pequeña o va atada a un término tan rebuscado que clasificar primero para él no trae a nadie por la puerta.
 
-El bloque concentrado arregla el perfil, corrige las fichas, repara los problemas evidentes del sitio, y redacta el puñado de páginas que responden lo que los clientes preguntan realmente. Ese es un trabajo finito con un estado final reconocible, antes que un compromiso indefinido, y lo que sigue resulta genuinamente más ligero: reseñas, contenido ocasional, y mantener los datos al día cuando algo cambie.
+## Lo que suele necesitar un consultorio independiente
 
-Un contrato indefinido a una cifra mensual constante no describe con exactitud ninguna de esas dos fases, lo cual merece advertirse cuando se propone uno.
+Para la mayoría de los consultorios independientes del Valle de San Gabriel, la forma honesta es un bloque concentrado de trabajo seguido de algo mucho más pequeño, y [la búsqueda local para un consultorio médico](/es/blog/seo-local-para-consultorios-medicos/) tiene menos piezas móviles de las que sugieren la mayoría de las propuestas.
 
-## La cifra, ya que lo pregunta
+El bloque concentrado reclama y corrige una ficha para el consultorio y para cada profesional clínico, arregla los directorios de aseguradoras y de salud, repara los problemas evidentes del sitio y redacta el puñado de páginas que responden lo que los pacientes preguntan de verdad, incluidos los planes que acepta y si está recibiendo pacientes nuevos. Ese es un trabajo finito con un estado final reconocible, y lo que viene después es genuinamente más ligero: pedir reseñas, añadir una página cuando el consultorio añade un servicio y mantener los datos al día cuando un profesional clínico se incorpora o se va. Esa misma base es la que hace que un consultorio sea [visible para los asistentes de IA](/es/blog/como-aparecer-en-las-respuestas-de-los-asistentes-de-ia/), así que no debería vendérsele una segunda vez con otro nombre.
 
-No existe un número correcto y el rango resulta enorme, lo cual constituye una respuesta real antes que una evasiva.
+Un contrato mensual indefinido por una cifra constante no describe con exactitud ninguna de las dos fases, lo cual conviene notar cuando alguien lo propone.
 
-Más útil: calcule cuánto vale para usted un cliente nuevo a lo largo de un año, y pregunte después cuántos clientes adicionales al mes tendría que producir este trabajo para pagarse solo. Si la respuesta es uno o dos, la propuesta probablemente merece intentarse, y si es ocho, pida al proveedor que explique cómo van a ocurrir esos ocho, y lea la respuesta con atención.
+## La cifra, ya que la pregunta
 
-**Fuentes:** [Central de la Búsqueda de Google, Funciones potenciadas por IA y tu sitio web](https://developers.google.com/search/docs/appearance/ai-features?hl=es-419) · [Ayuda de Perfil de Negocio de Google, Sugerencias para mejorar tu ranking local en Google](https://support.google.com/business/answer/7091?hl=es-419)
+No existe una cifra correcta, y el rango entre agencias es enorme, lo cual es una respuesta real y no una evasiva. Lo que usted sí puede calcular es si una cifra concreta podría pagarse sola.
+
+Calcule cuánto vale un paciente nuevo para el consultorio a lo largo de un año, descontado el costo de atenderlo, y después pregunte cuántos pacientes nuevos adicionales al mes tendría que producir el trabajo para cubrir su tarifa. Solo como ilustración, con números inventados para la aritmética y no tomados de ninguna encuesta: si un paciente nuevo le dejara al consultorio $600 al año después de costos, una tarifa mensual de $1,500 necesitaría entre dos y tres pacientes nuevos adicionales cada mes solo para quedar a mano. Si la respuesta con sus propios números es uno o dos, probablemente valga la pena probar la propuesta durante un periodo definido, pero si es ocho, pídale a la agencia que explique cómo van a llegar esos ocho, y lea la respuesta con atención.
+
+Si quiere una segunda opinión desinteresada sobre una propuesta antes de firmarla, eso forma parte de lo que cubre una [Revisión integral del consultorio](/es/servicios/revision-del-consultorio/), y a veces la conclusión honesta es que la propuesta está bien tal como está redactada.
+
+**Fuentes:** [Google Search Central, Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=en) · [Ayuda de Perfil de Negocio de Google, Tips to improve your local ranking on Google](https://support.google.com/business/answer/7091?hl=en) · [Google Search Central, Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/appearance/ai-features?hl=en)
