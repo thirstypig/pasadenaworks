@@ -62,4 +62,4 @@ Google 關於其 AI 功能的文件就是一個有用的例子，因為當下相
 
 如果這四點都成立，那麼即使價格高於別人，它也很可能是公道的。如果一點都不成立，那麼即使價格很低，它也太貴了，因為您買到的是一套安排而非一項服務，而那套安排才是昂貴的部分。
 
-**參考來源：**[Google 搜尋中心，AI 功能與您的網站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-TW) · [Google 商家檔案說明，要求商家檔案擁有權](https://support.google.com/business/answer/4566671?hl=zh-TW)
+**參考來源：**[Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能進行網站最佳化](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-tw) · [Google 商家檔案說明，要求商家檔案擁有權](https://support.google.com/business/answer/4566671?hl=zh-TW)

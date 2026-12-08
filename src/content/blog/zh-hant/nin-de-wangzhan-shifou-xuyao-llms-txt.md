@@ -62,4 +62,4 @@ Google 關於 AI 功能的說明文件在這一點上罕見地直接，且值得
 
 這三項檢查之中的每一項，處理的都是有據可查、確實會影響您是否出現的事情；而那個檔案仍屬推測性質。以低廉的代價去做推測性的事完全合情合理，然而被當作「有據可查之事」來收費，就不合理了。
 
-**來源：** [Google 搜尋中心，AI 功能與您的網站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-tw) · [OpenAI，OpenAI 檢索器總覽](https://developers.openai.com/api/docs/bots)
+**來源：** [Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能進行網站最佳化](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-tw) · [OpenAI，OpenAI 檢索器總覽](https://developers.openai.com/api/docs/bots)

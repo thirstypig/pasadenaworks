@@ -64,4 +64,4 @@ A la mayoría de los negocios pequeños les sirve mejor un diagnóstico pagado p
 
 Esa estructura cuesta poco, produce algo que usted conserva al margen de lo que ocurra después, y le dice muchísimo sobre si quiere trabajar con esta persona. Un consultor que se resiste a vender un diagnóstico, y quiere empezar con un contrato de doce meses, le ha indicado cuál de los cuatro modelos está optimizando.
 
-**Fuentes:** [Ayuda de Perfil de Negocio de Google, Sugerencias para mejorar tu ranking local en Google](https://support.google.com/business/answer/7091?hl=es-419) · [Central de la Búsqueda de Google, Funciones potenciadas por IA y tu sitio web](https://developers.google.com/search/docs/appearance/ai-features?hl=es-419)
+**Fuentes:** [Ayuda de Perfil de Negocio de Google, Sugerencias para mejorar tu ranking local en Google](https://support.google.com/business/answer/7091?hl=es-419) · [Central de la Búsqueda de Google, Cómo optimizar tu sitio web para las funciones potenciadas por IA generativa en la Búsqueda de Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es-419)

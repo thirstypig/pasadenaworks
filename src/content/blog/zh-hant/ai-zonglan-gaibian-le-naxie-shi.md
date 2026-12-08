@@ -58,4 +58,4 @@ Search Console 會單獨報告生成式 AI 功能，而這份報表如今除了�
 
 這個結論比被拿去行銷的那一個乏味，而它的好處在於，它與說明文件所寫的內容一致。
 
-**來源：** [Google 搜尋中心，AI 功能與您的網站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-tw) · [Search Console 說明，生成式 AI 成效報表](https://support.google.com/webmasters/answer/16984139?hl=zh-Hant)
+**來源：** [Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能進行網站最佳化](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-tw) · [Search Console 說明，生成式 AI 成效報表](https://support.google.com/webmasters/answer/16984139?hl=zh-Hant)

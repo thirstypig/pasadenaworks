@@ -62,4 +62,4 @@ Empiece por su propio `robots.txt`, confirmando que nada en él bloquee a los ra
 
 Nada de lo anterior constituye propiamente una estrategia, y nada de ello cuesta más que una tarde de trabajo dedicada exclusivamente a comprobaciones elementales. Es el piso poco vistoso bajo un tema que ha atraído una cantidad notable de ruido costoso, y la mayoría de los consultorios ausentes de estas respuestas faltan por un motivo que figura en algún punto de esa lista.
 
-**Fuentes:** [OpenAI, Descripción general de los rastreadores de OpenAI](https://developers.openai.com/api/docs/bots) · [Google Search Central, Funciones de IA y su sitio web](https://developers.google.com/search/docs/appearance/ai-features?hl=es-419)
+**Fuentes:** [OpenAI, Descripción general de los rastreadores de OpenAI](https://developers.openai.com/api/docs/bots) · [Central de la Búsqueda de Google, Cómo optimizar tu sitio web para las funciones potenciadas por IA generativa en la Búsqueda de Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es-419)

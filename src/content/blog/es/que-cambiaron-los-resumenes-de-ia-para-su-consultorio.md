@@ -58,4 +58,4 @@ Para la mayoría de los consultorios, los Resúmenes de IA cambiaron la forma de
 
 Es una conclusión más aburrida que la que se comercializa, y tiene la ventaja de coincidir con lo que dice la documentación.
 
-**Fuentes:** [Google Search Central, Funciones de IA y su sitio web](https://developers.google.com/search/docs/appearance/ai-features?hl=es-419) · [Ayuda de Search Console, Informe de rendimiento de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=es-419)
+**Fuentes:** [Central de la Búsqueda de Google, Cómo optimizar tu sitio web para las funciones potenciadas por IA generativa en la Búsqueda de Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es-419) · [Ayuda de Search Console, Informe de rendimiento de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=es-419)

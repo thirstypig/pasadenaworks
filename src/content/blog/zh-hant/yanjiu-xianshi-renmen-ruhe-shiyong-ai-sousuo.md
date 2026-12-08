@@ -52,4 +52,4 @@ slug: yanjiu-xianshi-renmen-ruhe-shiyong-ai-sousuo
 
 另外，請把那個 1% 當作它本來的樣子：一項修正。被摘要引用是件值得有的事，而它不值得您圍著它重構自己的生意；因為按已發表的證據，它每一百次才帶來一次造訪。
 
-**參考來源：**[皮尤研究中心，當搜尋結果中出現 AI 摘要時，Google 使用者更不容易點擊連結（英文）](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) · [Google 搜尋中心，AI 功能與您的網站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-TW)
+**參考來源：**[皮尤研究中心，當搜尋結果中出現 AI 摘要時，Google 使用者更不容易點擊連結（英文）](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) · [Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能進行網站最佳化](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-tw)

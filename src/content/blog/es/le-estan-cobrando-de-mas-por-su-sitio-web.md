@@ -62,4 +62,4 @@ Debería poder decir, en una frase y sin consultar nada, qué está pagando; deb
 
 Si esas cuatro cosas son ciertas, el precio es muy probablemente justo aunque resulte más alto que el de otro. Si ninguna lo es, el precio resulta demasiado alto aunque sea bajo, porque lo que está comprando es un acuerdo en lugar de un servicio, y el acuerdo es la parte cara.
 
-**Fuentes:** [Central de la Búsqueda de Google, Funciones potenciadas por IA y tu sitio web](https://developers.google.com/search/docs/appearance/ai-features?hl=es-419) · [Ayuda de Perfil de Negocio de Google, Cómo solicitar la propiedad de un Perfil de Negocio](https://support.google.com/business/answer/4566671?hl=es-419)
+**Fuentes:** [Central de la Búsqueda de Google, Cómo optimizar tu sitio web para las funciones potenciadas por IA generativa en la Búsqueda de Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es-419) · [Ayuda de Perfil de Negocio de Google, Cómo solicitar la propiedad de un Perfil de Negocio](https://support.google.com/business/answer/4566671?hl=es-419)

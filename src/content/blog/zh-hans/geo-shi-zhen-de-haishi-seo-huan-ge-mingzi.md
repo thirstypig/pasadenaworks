@@ -56,4 +56,4 @@ Google 清单中有一项尤其值得诊所留意，即它警告不要在网络�
 
 任何把 GEO 当作一门独立学科来推销的人，都应当被要求指出相关文档；而提出这一要求最可能带来的结果，是一份更谦逊、也更准确的工作描述。对诊所负责人而言，这是一个好结果，而得到它的代价，只是在签约之前多问一个问题。
 
-**来源：** [Google 搜索中心，针对 Google 搜索中的生成式 AI 功能优化您的网站](https://developers.google.com/search/docs/appearance/ai-features?hl=en) · [Google 搜索中心，Google 搜索关于使用第三方 SEO 工具、服务与建议的指南](https://developers.google.com/search/docs/fundamentals/third-party-seo?hl=en) · [Search Console 帮助，生成式 AI 效果报告](https://support.google.com/webmasters/answer/16984139?hl=en)
+**来源：** [Google 搜索中心，针对 Google 搜索的生成式 AI 功能优化您的网站](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-cn) · [Google 搜索中心，Google 搜索关于使用第三方 SEO 工具、服务与建议的指南](https://developers.google.com/search/docs/fundamentals/third-party-seo?hl=en) · [Search Console 帮助，生成式 AI 效果报告](https://support.google.com/webmasters/answer/16984139?hl=en)

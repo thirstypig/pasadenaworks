@@ -62,4 +62,4 @@ Google 的 Search Console 会单独报告生成式 AI 功能，显示展示次�
 
 真正被这项转变所伤的，多半是那些流量始终属于资讯型而从不属于商业型的网站。若某人的生计取决于成为那个告诉陌生人几点天黑的页面，那确实是一项真实的损失。而对于一家人们先选择、再上门的诊所而言，决定从来就不是在您的网站上做出的；网站只是让决定有了依据，如今依然如此。
 
-**来源：** [Search Console 帮助，生成式 AI 效果报告](https://support.google.com/webmasters/answer/16984139?hl=zh-Hans) · [Google 搜索中心，AI 功能与您的网站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-cn)
+**来源：** [Search Console 帮助，生成式 AI 效果报告](https://support.google.com/webmasters/answer/16984139?hl=zh-Hans) · [Google 搜索中心，针对 Google 搜索的生成式 AI 功能优化您的网站](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-cn)

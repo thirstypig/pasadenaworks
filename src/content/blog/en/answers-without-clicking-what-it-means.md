@@ -62,4 +62,4 @@ Keep the factual questions answered accurately wherever they get answered — yo
 
 The businesses hurt by this shift are largely the ones whose traffic was always informational and never commercial. If somebody's living depended on being the page that told strangers what time it gets dark, that is a real loss. For a practice that people choose and then visit, the decision was never made on your website; it was only informed there, and it still is.
 
-**Sources:** [Search Console Help, Generative AI performance report](https://support.google.com/webmasters/answer/16984139) · [Google Search Central, AI Features and Your Website](https://developers.google.com/search/docs/appearance/ai-features)
+**Sources:** [Search Console Help, Generative AI performance report](https://support.google.com/webmasters/answer/16984139) · [Google Search Central, Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)

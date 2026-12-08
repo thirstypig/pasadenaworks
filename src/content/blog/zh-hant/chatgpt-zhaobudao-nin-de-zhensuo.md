@@ -62,4 +62,4 @@ Google 確實提出的那項要求既尋常又熟悉：頁面若要具備資格�
 
 這一切都算不上策略，成本也不超過一個下午。它只是一個議題底下那層毫不起眼的地基，而這個議題已經吸引了數量可觀的昂貴雜訊；那些沒有出現在這類回答裡的診所，多數是由於清單上某一項原因而缺席的。
 
-**來源：** [OpenAI，OpenAI 檢索器總覽](https://developers.openai.com/api/docs/bots) · [Google 搜尋中心，AI 功能與您的網站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-tw)
+**來源：** [OpenAI，OpenAI 檢索器總覽](https://developers.openai.com/api/docs/bots) · [Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能進行網站最佳化](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-tw)

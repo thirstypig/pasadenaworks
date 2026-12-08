@@ -56,4 +56,4 @@ Google 關於自家 AI 功能的文件解釋了報表口徑，而這份解釋正
 
 現實的立場是：這只是若干輸入之一；它可以在輪廓上被測量，而非在細節上；並且，一家依據輪廓作決定的企業，會比一家苦等一個不會到來的數字的企業過得更好。
 
-**參考來源：**[Search Console 說明，成效報表 (搜尋結果)](https://support.google.com/webmasters/answer/7576553?hl=zh-TW) · [Google 搜尋中心，AI 功能與您的網站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-TW)
+**參考來源：**[Search Console 說明，成效報表 (搜尋結果)](https://support.google.com/webmasters/answer/7576553?hl=zh-TW) · [Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能進行網站最佳化](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-tw)

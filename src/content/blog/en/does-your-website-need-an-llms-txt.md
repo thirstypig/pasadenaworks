@@ -62,4 +62,4 @@ If you have a short window and would like it spent well, begin by reading your o
 
 Each of those three checks addresses something documented to affect whether you appear at all, whereas the file remains speculative — and while it is perfectly reasonable to do the speculative thing cheaply, it is not reasonable to be charged for it as though it were the documented one.
 
-**Sources:** [Google Search Central, AI Features and Your Website](https://developers.google.com/search/docs/appearance/ai-features) · [OpenAI, Overview of OpenAI Crawlers](https://developers.openai.com/api/docs/bots)
+**Sources:** [Google Search Central, Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) · [OpenAI, Overview of OpenAI Crawlers](https://developers.openai.com/api/docs/bots)

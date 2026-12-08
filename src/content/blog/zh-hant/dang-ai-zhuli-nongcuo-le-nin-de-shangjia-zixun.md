@@ -60,4 +60,4 @@ slug: dang-ai-zhuli-nongcuo-le-nin-de-shangjia-zixun
 
 而這指向的結論，與本站多數文章相同：把商家檔案修對、把網站修對、把那三個登著錯誤號碼的名錄網站修對。這項工作會順帶修正那些助理；因為它們讀的，正是這些來源。
 
-**參考來源：**[皮尤研究中心，當搜尋結果中出現 AI 摘要時，Google 使用者更不容易點擊連結（英文）](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) · [Google 搜尋中心，AI 功能與您的網站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-TW)
+**參考來源：**[皮尤研究中心，當搜尋結果中出現 AI 摘要時，Google 使用者更不容易點擊連結（英文）](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) · [Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能進行網站最佳化](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-tw)

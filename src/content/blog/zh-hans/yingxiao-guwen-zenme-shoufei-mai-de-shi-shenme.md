@@ -64,4 +64,4 @@ Google 自家的文档写道："针对生成式 AI 搜索体验进行优化就�
 
 这样的结构花费不高，产出的东西无论后续如何都归您所有，并且它会告诉您大量信息：您到底想不想和这个人合作。一位抗拒把诊断单独卖给您、而想从一份十二个月的合约开始的顾问，已经告诉了您：他正在优化的是那四种模式中的哪一种。
 
-**参考来源：**[Google 商家资料帮助，提升 Google 上本地搜索排名的技巧](https://support.google.com/business/answer/7091?hl=zh-CN) · [Google 搜索中心，AI 功能和您的网站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-CN)
+**参考来源：**[Google 商家资料帮助，提升 Google 上本地搜索排名的技巧](https://support.google.com/business/answer/7091?hl=zh-CN) · [Google 搜索中心，针对 Google 搜索的生成式 AI 功能优化您的网站](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-cn)

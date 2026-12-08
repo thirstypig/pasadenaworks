@@ -62,4 +62,4 @@ You should be able to say, in one sentence and without looking anything up, what
 
 If all four are true, the price is very likely fair even if it is higher than somebody else's. If none of them are, the price is too high even if it is low, because you are buying an arrangement rather than a service, and the arrangement is the expensive part.
 
-**Sources:** [Google Search Central, AI Features and Your Website](https://developers.google.com/search/docs/appearance/ai-features) · [Google Business Profile Help, Request ownership of a profile](https://support.google.com/business/answer/4566671?hl=en)
+**Sources:** [Google Search Central, Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) · [Google Business Profile Help, Request ownership of a profile](https://support.google.com/business/answer/4566671?hl=en)

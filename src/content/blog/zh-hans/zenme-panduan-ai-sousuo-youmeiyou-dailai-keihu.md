@@ -56,4 +56,4 @@ Google 关于自家 AI 功能的文档解释了报表口径，而这份解释正
 
 现实的立场是：这只是若干输入之一；它可以在轮廓上被测量，而非在细节上；并且，一家依据轮廓作决定的企业，会比一家苦等一个不会到来的数字的企业过得更好。
 
-**参考来源：**[Search Console 帮助，效果报告（搜索结果）](https://support.google.com/webmasters/answer/7576553?hl=zh-CN) · [Google 搜索中心，AI 功能和您的网站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-CN)
+**参考来源：**[Search Console 帮助，效果报告（搜索结果）](https://support.google.com/webmasters/answer/7576553?hl=zh-CN) · [Google 搜索中心，针对 Google 搜索的生成式 AI 功能优化您的网站](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-cn)

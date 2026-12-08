@@ -62,4 +62,4 @@ Begin with your own `robots.txt`, confirming that nothing in it blocks search cr
 
 None of that amounts to a strategy, and none of it costs anything beyond an afternoon. It is the unglamorous floor beneath a subject that has attracted a remarkable quantity of expensive noise, and the majority of practices missing from these answers are missing for a reason that appears somewhere on that list.
 
-**Sources:** [OpenAI, Overview of OpenAI Crawlers](https://developers.openai.com/api/docs/bots) · [Google Search Central, AI Features and Your Website](https://developers.google.com/search/docs/appearance/ai-features)
+**Sources:** [OpenAI, Overview of OpenAI Crawlers](https://developers.openai.com/api/docs/bots) · [Google Search Central, Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)

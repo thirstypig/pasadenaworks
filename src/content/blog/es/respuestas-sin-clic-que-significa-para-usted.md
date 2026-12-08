@@ -62,4 +62,4 @@ Mantenga las preguntas factuales respondidas con exactitud dondequiera que se re
 
 Los negocios perjudicados por este cambio son en buena medida aquellos cuyo tráfico siempre fue informativo y nunca comercial. Si el sustento de alguien dependía de ser la página que le decía a desconocidos a qué hora anochece, eso constituye una pérdida real. Para un consultorio que la gente elige y luego visita, la decisión nunca se tomó en su sitio web; allí únicamente se informaba, y allí se sigue informando.
 
-**Fuentes:** [Ayuda de Search Console, Informe de rendimiento de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=es-419) · [Google Search Central, Funciones de IA y su sitio web](https://developers.google.com/search/docs/appearance/ai-features?hl=es-419)
+**Fuentes:** [Ayuda de Search Console, Informe de rendimiento de IA generativa](https://support.google.com/webmasters/answer/16984139?hl=es-419) · [Central de la Búsqueda de Google, Cómo optimizar tu sitio web para las funciones potenciadas por IA generativa en la Búsqueda de Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es-419)

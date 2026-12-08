@@ -62,4 +62,4 @@ Si dispone de una ventana breve y quiere emplearla bien, comience leyendo su pro
 
 Cada una de esas tres comprobaciones aborda algo documentado que afecta a si usted aparece, mientras que el archivo sigue siendo especulativo; y aunque resulta perfectamente razonable hacer lo especulativo de forma barata, no resulta razonable que se lo cobren como si fuera lo documentado.
 
-**Fuentes:** [Google Search Central, Funciones de IA y su sitio web](https://developers.google.com/search/docs/appearance/ai-features?hl=es-419) · [OpenAI, Descripción general de los rastreadores de OpenAI](https://developers.openai.com/api/docs/bots)
+**Fuentes:** [Central de la Búsqueda de Google, Cómo optimizar tu sitio web para las funciones potenciadas por IA generativa en la Búsqueda de Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es-419) · [OpenAI, Descripción general de los rastreadores de OpenAI](https://developers.openai.com/api/docs/bots)

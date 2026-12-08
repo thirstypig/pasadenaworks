@@ -60,4 +60,4 @@ Pew's tracking of 68,879 real searches found that when an AI summary appeared, a
 
 Which points toward the same conclusion as most things on this site: fix the profile, fix the site, fix the three directories carrying the wrong number. That work corrects the assistants as a side effect, because those were the sources they were reading.
 
-**Sources:** [Pew Research Center, Google users are less likely to click on links when an AI summary appears](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) · [Google Search Central, AI Features and Your Website](https://developers.google.com/search/docs/appearance/ai-features?hl=en)
+**Sources:** [Pew Research Center, Google users are less likely to click on links when an AI summary appears](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) · [Google Search Central, Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=en)

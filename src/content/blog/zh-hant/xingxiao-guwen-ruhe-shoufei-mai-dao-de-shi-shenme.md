@@ -64,4 +64,4 @@ Google 自家的文件寫道：「針對生成式 AI 搜尋進行最佳化，就
 
 這樣的結構花費不高，產出的東西無論後續如何都歸您所有，並且它會告訴您大量訊息：您到底想不想和這個人合作。一位抗拒把診斷單獨賣給您、而想從一份十二個月合約開始的顧問，已經告訴了您：他正在最佳化的是那四種模式中的哪一種。
 
-**參考來源：**[Google 商家檔案說明，改善商家在 Google 本地排名的訣竅](https://support.google.com/business/answer/7091?hl=zh-TW) · [Google 搜尋中心，AI 功能與您的網站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-TW)
+**參考來源：**[Google 商家檔案說明，改善商家在 Google 本地排名的訣竅](https://support.google.com/business/answer/7091?hl=zh-TW) · [Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能進行網站最佳化](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-tw)

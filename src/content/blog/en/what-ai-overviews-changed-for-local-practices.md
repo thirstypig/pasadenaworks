@@ -58,4 +58,4 @@ For most practices, AI Overviews changed the shape of the traffic more than the 
 
 That is a duller conclusion than the one being marketed, and it has the advantage of being what the documentation says.
 
-**Sources:** [Google Search Central, AI Features and Your Website](https://developers.google.com/search/docs/appearance/ai-features) · [Search Console Help, Generative AI performance report](https://support.google.com/webmasters/answer/16984139)
+**Sources:** [Google Search Central, Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) · [Search Console Help, Generative AI performance report](https://support.google.com/webmasters/answer/16984139)

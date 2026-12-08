@@ -62,4 +62,4 @@ Google 确实提出的那项要求既寻常又熟悉：网页若要具备资格�
 
 这一切都算不上策略，成本也不超过一个下午。它只是一个话题底下那层毫不起眼的地基，而这个话题已经吸引了数量可观的昂贵噪音；那些没有出现在这类回答里的诊所，多数是由于清单上某一项原因而缺席的。
 
-**来源：** [OpenAI，OpenAI 抓取工具概览](https://developers.openai.com/api/docs/bots) · [Google 搜索中心，AI 功能与您的网站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-cn)
+**来源：** [OpenAI，OpenAI 抓取工具概览](https://developers.openai.com/api/docs/bots) · [Google 搜索中心，针对 Google 搜索的生成式 AI 功能优化您的网站](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-cn)

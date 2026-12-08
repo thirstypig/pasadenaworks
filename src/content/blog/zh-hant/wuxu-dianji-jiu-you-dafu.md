@@ -62,4 +62,4 @@ Google 的 Search Console 會單獨報告生成式 AI 功能的成效，顯示�
 
 真正被這項轉變所傷的，多半是那些流量始終屬於資訊型而從不屬於商業型的網站。若某人的生計取決於成為那個告訴陌生人幾點天黑的頁面，那確實是一項真實的損失。而對於一間人們先選擇、再上門的診所而言，決定從來就不是在您的網站上做出的；網站只是讓決定有了依據，如今依然如此。
 
-**來源：** [Search Console 說明，生成式 AI 成效報表](https://support.google.com/webmasters/answer/16984139?hl=zh-Hant) · [Google 搜尋中心，AI 功能與您的網站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-tw)
+**來源：** [Search Console 說明，生成式 AI 成效報表](https://support.google.com/webmasters/answer/16984139?hl=zh-Hant) · [Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能進行網站最佳化](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-tw)

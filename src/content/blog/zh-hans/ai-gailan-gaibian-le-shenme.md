@@ -58,4 +58,4 @@ Search Console 会单独报告生成式 AI 功能，而这份报告如今除了�
 
 这个结论比被拿去营销的那一个乏味，而它的好处在于，它与文档所写的内容一致。
 
-**来源：** [Google 搜索中心，AI 功能与您的网站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-cn) · [Search Console 帮助，生成式 AI 效果报告](https://support.google.com/webmasters/answer/16984139?hl=zh-Hans)
+**来源：** [Google 搜索中心，针对 Google 搜索的生成式 AI 功能优化您的网站](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-cn) · [Search Console 帮助，生成式 AI 效果报告](https://support.google.com/webmasters/answer/16984139?hl=zh-Hans)

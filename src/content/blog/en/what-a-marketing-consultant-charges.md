@@ -64,4 +64,4 @@ Most small businesses are best served by a paid diagnosis first — a few hours,
 
 That structure costs little, produces something you own regardless of what happens next, and tells you a great deal about whether you want to work with this person. A consultant who resists selling a diagnosis, and wants to begin with a twelve-month retainer, has told you which of the four models they are optimizing for.
 
-**Sources:** [Google Business Profile Help, Tips to improve your local ranking on Google](https://support.google.com/business/answer/7091?hl=en) · [Google Search Central, AI Features and Your Website](https://developers.google.com/search/docs/appearance/ai-features?hl=en)
+**Sources:** [Google Business Profile Help, Tips to improve your local ranking on Google](https://support.google.com/business/answer/7091?hl=en) · [Google Search Central, Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=en)

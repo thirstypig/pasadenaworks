@@ -70,4 +70,4 @@ slug: seo-jiujing-gai-hua-duoshao-yusuan
 
 如果您希望在簽約之前，請一位不涉利益的人對提案給出第二意見，這正是[診所經營診斷](/zh-hant/fuwu/jingying-zhenduan/)所涵蓋的工作之一；而有時候，誠實的結論是這份提案照原樣就沒有問題。
 
-**參考來源：**[Google 搜尋中心，您是否需要 SEO？](https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=zh-TW) · [Google 商家檔案說明，改善商家在 Google 本地排名的訣竅](https://support.google.com/business/answer/7091?hl=zh-TW) · [Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能最佳化您的網站](https://developers.google.com/search/docs/appearance/ai-features?hl=zh-TW)
+**參考來源：**[Google 搜尋中心，您是否需要 SEO？](https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=zh-TW) · [Google 商家檔案說明，改善商家在 Google 本地排名的訣竅](https://support.google.com/business/answer/7091?hl=zh-TW) · [Google 搜尋中心，針對 Google 搜尋的生成式 AI 功能進行網站最佳化](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=zh-tw)
