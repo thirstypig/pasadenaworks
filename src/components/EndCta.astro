@@ -47,7 +47,7 @@ const strings = t(locale);
     {strings.endCta.related} <a href={href}>{copy.title}</a> &rsaquo;
   </p>
   <p class="end-cta__actions">
-    <a class="btn" href={site.bookingUrl} target="_blank" rel="noopener">{strings.nav.bookCall} &rsaquo;</a>
+    <a class="btn" href={`${localeUrl(locale)}#contact`}>{strings.nav.bookCall} &rsaquo;</a>
     <a class="end-cta__phone" href={`tel:${site.phone}`}>{site.phoneDisplay}</a>
   </p>
 </div>

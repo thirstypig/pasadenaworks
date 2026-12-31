@@ -1,6 +1,6 @@
 # STATUS — pasadenaworks
 
-**Last updated:** 2026-12-07
+**Last updated:** 2026-12-30
 
 ## One-line description
 Four-language marketing site for Pasadena Works, a consultancy for independent health practices in Southern California.
@@ -44,6 +44,7 @@ Four-language marketing site for Pasadena Works, a consultancy for independent h
 4. Per-specialty pages, if one practice type becomes a steady client source (spec §9).
 
 ## Decisions changed recently
+- 2026-12-30: every "Book a free call" button goes to the contact form instead of the self-hosted Cal.com page, so Cal.com can be switched off to save money. The homepage's line above the form now offers the phone number.
 - Audience: small businesses → independent health practices (2026-09-14).
 - Pillars: websites/search/consulting/ads → websites/digitize/consulting/transition (2026-09-23).
 - Digitize post target lowered 24 → 14, protecting the AI-search, ADA and domain clusters.

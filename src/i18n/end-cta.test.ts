@@ -3,6 +3,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DIST, builtPages } from '../utils/built-pages';
 import { mainProse } from '../../scripts/readability.mjs';
+import { localeUrl } from './routes';
 import { t } from './utils';
 import { LOCALES, type Locale } from './ui';
 import { site } from '../data/site';
@@ -54,7 +55,9 @@ describe.skipIf(!existsSync(DIST))('the blog closing blurb, on built posts', () 
       const locale = (LOCALES.find((l) => l !== 'en' && page.startsWith(`${l}/`)) ?? 'en') as Locale;
       const strings = t(locale);
       if (!html.includes(strings.endCta.blurb)) missing.push(`${page}: blurb`);
-      if (!html.includes(site.bookingUrl)) missing.push(`${page}: booking link`);
+      if (!html.includes(`href="${localeUrl(locale)}#contact"`)) missing.push(`${page}: booking link to the contact form`);
+      // Cal.com is being switched off (2026-12-30): a link to it would be dead.
+      if (html.includes('schedule.pasadenaworks.com')) missing.push(`${page}: still links to Cal.com`);
       if (!html.includes(site.phoneDisplay)) missing.push(`${page}: telephone number`);
     }
     expect(missing).toEqual([]);

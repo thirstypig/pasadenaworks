@@ -6,7 +6,7 @@
 import type { Locale } from '../i18n/ui';
 import { about } from '../data/about';
 import { t } from '../i18n/utils';
-import { site } from '../data/site';
+import { localeUrl } from '../i18n/routes';
 
 interface Props {
   locale: Locale;
@@ -26,6 +26,6 @@ const strings = t(locale);
     </>
   ))}
   <p>
-    <a class="btn" href={site.bookingUrl} target="_blank" rel="noopener">{strings.nav.bookCall} &rsaquo;</a>
+    <a class="btn" href={`${localeUrl(locale)}#contact`}>{strings.nav.bookCall} &rsaquo;</a>
   </p>
 </section>
